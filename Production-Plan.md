@@ -1,0 +1,10 @@
+- media docena de leche semidesnatada
+- 1 pote detergente baño
+- 1 tarro de olivas
+- cosas merienda
+- Insecticida
+- Carne
+- Judia verde
+- legumbres
+- 3 garrafas de 8 Litros de agua
+- cocacolas
