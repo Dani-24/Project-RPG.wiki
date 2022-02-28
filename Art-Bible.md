@@ -1,0 +1,1 @@
+Eduardo, apostol 3, parrafo 1: "- Haced, haced arte"
