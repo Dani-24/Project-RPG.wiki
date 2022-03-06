@@ -321,7 +321,7 @@ As the 8-bit sound fits with our game idea, we will use jsfxr for a lot of sound
 
 ### Software Version
 
-This software is online and also has a downloadeable version, but in both cases the version doesn't matter in this case.
+In this case, this software version doesn't matter as it has an online version.
 
 ## [Bosca Ceoil](https://boscaceoil.net)
 Bosca Ceoil is a super simple tool for creating music. Is free to use and targeted to indie games developers and beginners in music creation.
