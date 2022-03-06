@@ -3,6 +3,7 @@
 * [Audio Files](https://github.com/Dani-24/RPG/wiki/Audio-Bible#audio-files)
 * [Audio Integration](https://github.com/Dani-24/RPG/wiki/Audio-Bible#audio-integration)
 * [Used Software](https://github.com/Dani-24/RPG/wiki/Audio-Bible#used-software)
+* [Links and references](https://github.com/Dani-24/RPG/wiki/Audio-Bible#links-and-references)
 
 # Introduction
 
@@ -342,3 +343,7 @@ This program is the profesional version of Bosca Ceoil, as we are not profeshion
 ### Software Version
 
 The Software version that we will use for this program is v20.7.2
+
+# Links and references
+
+Enlaces aquí!
