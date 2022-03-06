@@ -10,9 +10,12 @@ This is the Audio Bible for our RPG project, here you can find the objectives of
 
 ## Audio Pillars & Characteristic
 
-As our game is based on classic 2D pixel art rpg-games, the soundtrack should have that retro theme
+As our game is based on classic 2D pixel art rpg-games, the soundtrack should have that retro-looking theme. Some active and hight music for battles and a more relaxing and misterious theme for the overworld (Non-battle).
+Some songs must be more situational, as the shop theme, if and enemy detects you before starting a battle, boss themes and chill levels theme.
 
 ## Open Source Audio
+
+As we are doing our best effort in making an original game, we will try to make original sounds and music for this project, but as we are not musicians and to save time for priority tasks we will also use free to use sounds and music without copyright. Some of these audios comes from websites as [FreeSound](https://freesound.org), [OpenSoundMusic](https://www.opensoundmusic.com/en/home-page-2/) and other websites as [Youtube](https://www.youtube.com) and [SoundCloud](https://soundcloud.com).
 
 # Audio Files
 
@@ -22,7 +25,8 @@ The following list shows all the audio files used in this project:
 
 | Name | Audio File | Description |
 | :--------: | :--------: | :---------: |
-| 
+| Spy | [music_spy](https://github.com/Dani-24/RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_spy.ogg?raw=true) | This will be the game main theme |
+| Test | [music_test](https://github.com/Dani-24/RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_test.ogg?raw=true) | This is a sample sound just for testing |
 
 ## Sound Effects
 
@@ -30,11 +34,11 @@ Sound effects used in this project:
 
 | Name | Audio File | Description |
 | :--------: | :--------: | :---------: |
-| 
+| Sfx | [sfx](https://github.com/Dani-24/RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/sfx.wav?raw=true) | Default sfx for testing | 
 
 # Audio Integration 
 
-In this last part, we will show you the audio integration in our project, which type of audio files are we using and as we are using SDL, we will need to implement a library to put all music and sound effects in our project; luckily, there is and open source free library called [SDL_Mixer](https://www.libsdl.org/projects/SDL_mixer/) that will simplify our work.
+In this last part, we will show you the audio integration in our project, which type of audio files are we using and as we are using SDL, we will need to implement a library to put all music and sound effects in our project; luckily, there is an open source free library called [SDL_Mixer](https://www.libsdl.org/projects/SDL_mixer/) that will simplify our work.
 
 ## Audio file type
 
@@ -297,7 +301,7 @@ private:
 
 Audacity is a free open source software for audio editing and recording. It allows everybody to edit, fade, cut, filter and more audio options.
 
-### ¿Why are we using this software?
+### Why are we using this software?
 
 The main use in our project for Audacity is to cut audio files, change the volume to certain sounds and also to convert files into .ogg or .wav if it's needed.
 
@@ -305,10 +309,20 @@ The main use in our project for Audacity is to cut audio files, change the volum
 
 The Software version that we will use for this program is v3.1.3
 
+## [jsfxr](https://sfxr.me)
+
+### Why are we using this software?
+
+
+
+### Software Version
+
+
+
 ## [Bosca Ceoil](https://boscaceoil.net)
 Bosca Ceoil is a super simple tool for creating music. Is free to use and targeted to indie games developers and beginners in music creation.
 
-### ¿Why are we using this software?
+### Why are we using this software?
 As we are the main targets of this program it that why we are going to use it. It allows us to make simple songs with a lot of retro-looking intrument sounds.
 
 ### Software Version
@@ -318,7 +332,7 @@ The Software version that we will use for this program is v2.0
 ## [Fl Studio](https://www.image-line.com/fl-studio/)
 FL Studio is a profeshional tool to compound music, as it allows musicians to connect their electrical instruments directly to the program. This is a paid software but it has a free trial version.
 
-### ¿Why are we using this software?
+### Why are we using this software?
 This program is the profesional version of Bosca Ceoil, as we are not profeshional musicians we will use this program just for some simple cool tunes.
 
 ### Software Version
