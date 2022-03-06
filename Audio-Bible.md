@@ -8,16 +8,18 @@
 
 This is the Audio Bible for our RPG project, here you can find the objectives of our project music, all the soundtrack, the Cpp code integration and which softwares have we used.
 
-## Audio Pillars & Characteristic
+## Audio Pillars & Characteristic [*POR ACABAR / COMPLETAR*]
 
 As our game is based on classic 2D pixel art rpg-games, the soundtrack should have that retro-looking theme. Some active and hight music for battles and a more relaxing and misterious theme for the overworld (Non-battle).
 Some songs must be more situational, as the shop theme, if and enemy detects you before starting a battle, boss themes and chill levels theme.
 
 ## Open Source Audio
 
-As we are doing our best effort in making an original game, we will try to make original sounds and music for this project, but as we are not musicians and to save time for priority tasks we will also use free to use sounds and music without copyright. Some of these audios comes from websites as [FreeSound](https://freesound.org), [OpenSoundMusic](https://www.opensoundmusic.com/en/home-page-2/) and other websites as [Youtube](https://www.youtube.com) and [SoundCloud](https://soundcloud.com).
+As we are doing our best effort in making an original game, we will try to make original sounds and music for this project, but as we are not musicians and to save time for priority tasks we will also use free to use sounds and music without copyright. Some of these audios comes from websites as [FreeSound](https://freesound.org), [OpenSoundMusic](https://www.opensoundmusic.com/en/home-page-2/), [Youtube](https://www.youtube.com) and [SoundCloud](https://soundcloud.com).
 
 # Audio Files
+
+The following tables are all the soundtrack and effects used in this project:
 
 ## Music
 
@@ -311,13 +313,15 @@ The Software version that we will use for this program is v3.1.3
 
 ## [jsfxr](https://sfxr.me)
 
+Jsfxr is a free online 8-bit sound maker which allows you to create sound effects for your game. You can create sounds mixing tons of options or you can just random pick some premade sound generators.
+
 ### Why are we using this software?
 
-
+As the 8-bit sound fits with our game idea, we will use jsfxr for a lot of sounds as movement, attacks and items.
 
 ### Software Version
 
-
+This software is online and also has a downloadeable version, but in both cases the version doesn't matter in this case.
 
 ## [Bosca Ceoil](https://boscaceoil.net)
 Bosca Ceoil is a super simple tool for creating music. Is free to use and targeted to indie games developers and beginners in music creation.
