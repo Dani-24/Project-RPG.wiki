@@ -1,8 +1,8 @@
 # Index
 * [Introduction](https://github.com/Dani-24/RPG/wiki/Audio-Bible#introduction)
-* [Audio Files](https://github.com/Dani-24/RPG/wiki/Audio-Bible#audiofiles)
-* [Audio Integration](https://github.com/Dani-24/RPG/wiki/Audio-Bible#audiointegration)
-* [Used Software](https://github.com/Dani-24/RPG/wiki/Audio-Bible#usedsoftware)
+* [Audio Files](https://github.com/Dani-24/RPG/wiki/Audio-Bible#audio-files)
+* [Audio Integration](https://github.com/Dani-24/RPG/wiki/Audio-Bible#audio-integration)
+* [Used Software](https://github.com/Dani-24/RPG/wiki/Audio-Bible#used-software)
 
 # Introduction
 
