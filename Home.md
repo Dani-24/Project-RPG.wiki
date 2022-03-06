@@ -5,8 +5,8 @@ Hola! soy Vince con Slap-Chop, y esto te VA a, faascinar!
 <img width="500" height="300" src="https://pbs.twimg.com/media/B4sLHQ6IUAEFAU-?format=jpg&name=360x360">
 
 # Index
-* [Team Members]()
-* [Introduction]()
+* [Team Members](https://github.com/Dani-24/RPG/wiki#suspicious-team-members)
+* [Introduction](https://github.com/Dani-24/RPG/wiki#introduction)
 * [GDD - Game Design Document](https://github.com/Dani-24/RPG/wiki/GDD-(Game-Design-Document))
 * [TDD - Technical Design Document](https://github.com/Dani-24/RPG/wiki/TDD-(Technical-Design-Document))
 * [Production Plan](https://github.com/Dani-24/RPG/wiki/Production-Plan)
@@ -14,7 +14,7 @@ Hola! soy Vince con Slap-Chop, y esto te VA a, faascinar!
 * [Art Bible](https://github.com/Dani-24/RPG/wiki/Art-Bible)
 * [Audio Bible](https://github.com/Dani-24/RPG/wiki/Audio-Bible)
 * [QA Workflow](https://github.com/Dani-24/RPG/wiki/Q&A-Workflow)
-* [Links & references]()
+* [Links & references](https://github.com/Dani-24/RPG/wiki#links--references)
 
 # Suspicious Team members:
 
