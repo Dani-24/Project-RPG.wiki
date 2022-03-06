@@ -34,7 +34,7 @@ Sound effects used in this project:
 
 # Audio Integration 
 
-In this last part, we will show you the audio integration in our project, which type of audio files are we using, what software are we gonna use and as we are using SDL, we will need to implement a library to put all music and sound effects in our project; luckily, there is and open source free library called [SDL_Mixer](https://www.libsdl.org/projects/SDL_mixer/) that will simplify our work.
+In this last part, we will show you the audio integration in our project, which type of audio files are we using and as we are using SDL, we will need to implement a library to put all music and sound effects in our project; luckily, there is and open source free library called [SDL_Mixer](https://www.libsdl.org/projects/SDL_mixer/) that will simplify our work.
 
 ## Audio file type
 
@@ -47,17 +47,6 @@ Ogg files will be used for music just for one reason, .ogg files have the same q
 As sound effects are not as long and big as music files are, we will use .Wav files for them, to grant them the best sound quality.
 
 The reason for not using .wav files on music is because .wav is not compressed audio and it becomes heavy in long audios.
-
-# Used Software
-
-## Audacity
-### ¿Why are we using this software?
-
-## Bosca Ceoil
-### ¿Why are we using this software?
-
-## Fl Studio 20
-### ¿Why are we using this software?
 
 ## SDL_Mixer
 
@@ -301,3 +290,14 @@ private:
 
 #endif // __AUDIO_H__
 ```
+
+# Used Software
+
+## Audacity
+### ¿Why are we using this software?
+
+## Bosca Ceoil
+### ¿Why are we using this software?
+
+## Fl Studio 20
+### ¿Why are we using this software?
