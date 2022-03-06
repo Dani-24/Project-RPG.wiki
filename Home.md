@@ -34,6 +34,8 @@ Xavier Lopez - [Xavierlm11](https://github.com/Xavierlm11)
 
 # Introduction
 
+This is the RPG Wiki! Check there all our game/project information and plans
+
 # Links & references
 
 Other projects made by Suspicious Team members:
