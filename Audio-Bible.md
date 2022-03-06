@@ -8,7 +8,7 @@
 
 This is the Audio Bible for our RPG project, here you can find the objectives of our project music, all the soundtrack, the Cpp code integration and which softwares have we used.
 
-## Audio Pillars & Characteristic [*POR ACABAR / COMPLETAR*]
+## Audio Pillars & Characteristics [*POR ACABAR / COMPLETAR*]
 
 As our game is based on classic 2D pixel art rpg-games, the soundtrack should have that retro-looking theme. Some active and hight music for battles and a more relaxing and misterious theme for the overworld (Non-battle).
 Some songs must be more situational, as the shop theme, if and enemy detects you before starting a battle, boss themes and chill levels theme.
