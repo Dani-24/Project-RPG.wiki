@@ -293,11 +293,34 @@ private:
 
 # Used Software
 
-## Audacity
+## [Audacity](https://audacity.es)
+
+Audacity is a free open source software for audio editing and recording. It allows everybody to edit, fade, cut, filter and more audio options.
+
 ### ¿Why are we using this software?
 
-## Bosca Ceoil
-### ¿Why are we using this software?
+The main use in our project for Audacity is to cut audio files, change the volume to certain sounds and also to convert files into .ogg or .wav if it's needed.
 
-## Fl Studio 20
+### Software Version
+
+The Software version that we will use for this program is v3.1.3
+
+## [Bosca Ceoil](https://boscaceoil.net)
+Bosca Ceoil is a super simple tool for creating music. Is free to use and targeted to indie games developers and beginners in music creation.
+
 ### ¿Why are we using this software?
+As we are the main targets of this program it that why we are going to use it. It allows us to make simple songs with a lot of retro-looking intrument sounds.
+
+### Software Version
+
+The Software version that we will use for this program is v2.0
+
+## [Fl Studio](https://www.image-line.com/fl-studio/)
+FL Studio is a profeshional tool to compound music, as it allows musicians to connect their electrical instruments directly to the program. This is a paid software but it has a free trial version.
+
+### ¿Why are we using this software?
+This program is the profesional version of Bosca Ceoil, as we are not profeshional musicians we will use this program just for some simple cool tunes.
+
+### Software Version
+
+The Software version that we will use for this program is v20.7.2
