@@ -35,3 +35,15 @@ Xavier Lopez - [Xavierlm11](https://github.com/Xavierlm11)
 # Introduction
 
 # Links & references
+
+Other projects made by Suspicious Team members:
+
+[Super Soukoban - by Sample Text](https://github.com/Akage369/SampleText)
+
+[The Legend of Kirbo - by Red Panda](https://github.com/Xavierlm11/Assignment1)
+
+[8ball-Pinball - by Dani24](https://github.com/Dani-24/Box2D-Pinball)
+
+[SDL Platformer - by MacacoSerapios](https://github.com/Dani-24/SDL_Platformer)
+
+[Wall-E Racing Car](https://github.com/laiapachon/RacingCar)
