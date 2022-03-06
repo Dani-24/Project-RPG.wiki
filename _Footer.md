@@ -1,1 +1,1 @@
-Un golpe, y blandes, dos golpes... papas fritas
+When the impostor is SUS. TU TU RU TU RUURU TUU.   TURU TU
