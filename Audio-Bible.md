@@ -1,1 +1,303 @@
-Imagiiiinaa, dar una oreooo
+# Index
+* [Introduction](https://github.com/Dani-24/RPG/wiki/Audio-Bible#introduction)
+* [Audio Files](https://github.com/Dani-24/RPG/wiki/Audio-Bible#audiofiles)
+* [Audio Integration](https://github.com/Dani-24/RPG/wiki/Audio-Bible#audiointegration)
+* [Used Software](https://github.com/Dani-24/RPG/wiki/Audio-Bible#usedsoftware)
+
+# Introduction
+
+This is the Audio Bible for our RPG project, here you can find the objectives of our project music, all the soundtrack, the Cpp code integration and which softwares have we used.
+
+## Audio Pillars & Characteristic
+
+As our game is based on classic 2D pixel art rpg-games, the soundtrack should have that retro theme
+
+## Open Source Audio
+
+# Audio Files
+
+## Music
+
+The following list shows all the audio files used in this project:
+
+| Name | Audio File | Description |
+| :--------: | :--------: | :---------: |
+| 
+
+## Sound Effects
+
+Sound effects used in this project:
+
+| Name | Audio File | Description |
+| :--------: | :--------: | :---------: |
+| 
+
+# Audio Integration 
+
+As we are using SDL, we need to implement a library to put all music and sound effects in our project; luckily, there is and open source free library called [SDL_Mixer](https://www.libsdl.org/projects/SDL_mixer/) that will simplify our work.
+
+## SDL_Mixer
+
+SDL_Mixer, as already mentioned, is a simple sound mixing library for SDL. It allows us to load audio files, fading between songs, basic controls as pause or volume and also to play them in different channels (allowing multiple audio files playing at the same time).
+
+### Audio.cpp
+
+Audio.cpp is the code file we will use to load and play audio using SDL_Mixer
+
+```cpp
+#include "App.h"
+#include "Audio.h"
+
+#include "Defs.h"
+#include "Log.h"
+
+#include "SDL/include/SDL.h"
+#include "SDL_mixer/include/SDL_mixer.h"
+
+Audio::Audio(App* application, bool start_enabled) : Module(application, start_enabled)
+{
+	music = NULL;
+	name.Create("audio");
+}
+
+// Destructor
+Audio::~Audio()
+{}
+
+// Called before render is available
+bool Audio::Awake(pugi::xml_node& config)
+{
+	LOG("Loading Audio Mixer");
+	bool ret = true;
+	SDL_Init(0);
+
+	if (SDL_InitSubSystem(SDL_INIT_AUDIO) < 0)
+	{
+		LOG("SDL_INIT_AUDIO could not initialize! SDL_Error: %s\n", SDL_GetError());
+		active = false;
+		ret = true;
+	}
+
+	int flags = MIX_INIT_OGG;
+	int init = Mix_Init(flags);
+
+	if ((init & flags) != flags)
+	{
+		LOG("Could not initialize Mixer lib. Mix_Init: %s", Mix_GetError());
+		active = false;
+		ret = true;
+	}
+
+	// Initialize SDL_mixer
+	if (Mix_OpenAudio(MIX_DEFAULT_FREQUENCY, MIX_DEFAULT_FORMAT, 2, 2048) < 0)
+	{
+		LOG("SDL_mixer could not initialize! SDL_mixer Error: %s\n", Mix_GetError());
+		active = false;
+		ret = true;
+	}
+
+	return ret;
+}
+
+// Called before quitting
+bool Audio::CleanUp()
+{
+	if (!active)
+		return true;
+
+	LOG("Freeing sound FX, closing Mixer and Audio subsystem");
+
+	if (music != NULL)
+	{
+		Mix_FreeMusic(music);
+	}
+
+	ListItem<Mix_Chunk*>* item;
+	for (item = fx.start; item != NULL; item = item->next)
+		Mix_FreeChunk(item->data);
+
+	fx.clear();
+
+	Mix_CloseAudio();
+	Mix_Quit();
+	SDL_QuitSubSystem(SDL_INIT_AUDIO);
+
+	return true;
+}
+
+// Play a music file
+bool Audio::PlayMusic(const char* path, float fade_time)
+{
+	bool ret = true;
+
+	if (!active)
+		return false;
+
+	if (music != NULL)
+	{
+		if (fade_time > 0.0f)
+		{
+			Mix_FadeOutMusic(int(fade_time * 50.0f));
+		}
+		else
+		{
+			Mix_HaltMusic();
+		}
+
+		// this call blocks until fade out is done
+		Mix_FreeMusic(music);
+	}
+
+	music = Mix_LoadMUS(path);
+
+	if (music == NULL)
+	{
+		LOG("Cannot load music %s. Mix_GetError(): %s\n", path, Mix_GetError());
+		ret = false;
+	}
+	else
+	{
+		if (fade_time > 0.0f)
+		{
+			if (Mix_FadeInMusic(music, -1, (int)(fade_time * 50.0f)) < 0)
+			{
+				LOG("Cannot fade in music %s. Mix_GetError(): %s", path, Mix_GetError());
+				ret = false;
+			}
+		}
+		else
+		{
+			if (Mix_PlayMusic(music, -1) < 0)
+			{
+				LOG("Cannot play in music %s. Mix_GetError(): %s", path, Mix_GetError());
+				ret = false;
+			}
+		}
+	}
+
+	LOG("Successfully playing %s", path);
+	return ret;
+}
+
+// Load WAV
+unsigned int Audio::LoadFx(const char* path)
+{
+	unsigned int ret = 0;
+
+	if (!active)
+		return 0;
+
+	Mix_Chunk* chunk = Mix_LoadWAV(path);
+
+	if (chunk == NULL)
+	{
+		LOG("Cannot load wav %s. Mix_GetError(): %s", path, Mix_GetError());
+	}
+	else
+	{
+		fx.add(chunk);
+		ret = fx.count();
+	}
+
+	return ret;
+}
+
+// Play WAV
+bool Audio::PlayFx(unsigned int id, int repeat)
+{
+	bool ret = false;
+
+	if (!active)
+		return false;
+
+	if (id > 0 && id <= fx.count())
+	{
+		Mix_PlayChannel(-1, fx[id - 1], repeat);
+	}
+
+	return ret;
+}
+
+// Change Music volume
+void Audio::ChangeVolume(int volume) {
+	Mix_VolumeMusic(volume);
+}
+
+// Change Sound Effects volume
+void Audio::ChangeFXVolume(int volume) {
+	Mix_Volume(-1, volume);
+}
+```
+
+### Audio.h
+
+Here is the Header file for Audio.cpp
+
+```cpp
+#ifndef __AUDIO_H__
+#define __AUDIO_H__
+
+#include "Module.h"
+
+#define DEFAULT_MUSIC_FADE_TIME 2.0f
+
+struct _Mix_Music;
+struct Mix_Chunk;
+
+class Audio : public Module
+{
+public:
+
+	Audio(App* application, bool start_enabled = true);
+	virtual ~Audio();
+
+	bool Awake(pugi::xml_node&);
+
+	bool CleanUp();
+
+	// Play a music file
+	bool PlayMusic(const char* path, float fadeTime = DEFAULT_MUSIC_FADE_TIME);
+
+	// Load a WAV in memory
+	unsigned int LoadFx(const char* path);
+
+	// Play a previously loaded WAV
+	bool PlayFx(unsigned int fx, int repeat = 0);
+
+	// Change music volume (from 0 to 128)
+	void ChangeVolume(int volume = 128);
+
+	// Change sfx volume (from 0 to 128)
+	void ChangeFXVolume(int volume = 128);
+
+private:
+
+	_Mix_Music* music;
+	List<Mix_Chunk*>	fx;
+};
+
+#endif // __AUDIO_H__
+```
+
+## Audio file type
+
+### .Ogg
+
+Ogg files will be used for music just for one reason, .ogg files have the same quality as .mp3 files and they occupies less memory, which is a plus for us as we need to optimize our project.
+
+### .Wav
+
+As sound effects are not as long and big as music files are, we will use .Wav files for them, to grant them the best sound quality.
+
+The reason for not using .wav files on music is because .wav is not compressed audio and it becomes heavy in long audios.
+
+# Used Software
+
+## Audacity
+### ¿Why are we using this software?
+
+## Bosca Ceoil
+### ¿Why are we using this software?
+
+## Fl Studio 20
+### ¿Why are we using this software?
