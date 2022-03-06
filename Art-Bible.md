@@ -27,7 +27,7 @@ Piskel is an online tool.
 
 Photoshop is one of the biggest and known image editors with illustration capabilities. Its also a paid product from Adobe.
 
-### Why using this software
+### Why using this software?
 
 When editing an image, photoshop is always your best partner.
 
@@ -38,7 +38,7 @@ The main version used will be Adobe Photoshop 2020
 
 ## [Photopea](https://www.photopea.com)
 
-### Why using this software
+### Why using this software?
 
 More or less the same functionality that photoshop grants us.
 
@@ -49,7 +49,11 @@ This software is online.
 
 ## Paint
 
-### Why using this software
+Paint is a free-to-use simple painting tool that comes preinstalled with all Windows versions. It allows you to paint with simple and limited tools.
+
+### Why using this software?
+
+This tool is simple and fast, and allow us to make concept arts, workflows & UIs when searching for ideas. 
 
 ### Version
 
@@ -58,4 +62,8 @@ Paint used version: v21H2 for Windows 10
 
 # Links and references
 
-Enlaces aquí!
+Another tool used for this Wiki and UI concepts is [Figma](https://www.figma.com)
+
+[Google Images](https://www.google.es/imghp)
+
+[Pinterest](https://www.pinterest.es)
