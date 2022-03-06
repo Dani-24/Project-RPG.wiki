@@ -1,1 +1,1 @@
-Spacial Pigs
+Check our [Readme](https://github.com/Dani-24/RPG#readme) and our [License](https://github.com/Dani-24/RPG/blob/main/LICENSE) here.
