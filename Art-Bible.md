@@ -1,7 +1,7 @@
 # Index
 * [Introduction](https://github.com/Dani-24/RPG/wiki/Art-Bible#introduction)
 * [Character References](https://github.com/Dani-24/RPG/wiki/Art-Bible#characters-references)
-* [Character Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#characters-sketches)
+* [Character Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#character-sketches)
 * [Used Software](https://github.com/Dani-24/RPG/wiki/Art-Bible#used-software)
 * [Links and references](https://github.com/Dani-24/RPG/wiki/Art-Bible#links-and-references)
 
