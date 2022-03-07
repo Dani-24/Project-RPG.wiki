@@ -60,6 +60,10 @@ This tool is simple and fast, and allow us to make concept arts, workflows & UIs
 Paint used version: v21H2 for Windows 10
 
 
+## Character Sketches
+
+[Character 1](https://cdn.discordapp.com/attachments/949257269248421900/950304063243845692/Rpg_project_1-8.png.png)
+
 # Links and references
 
 Another tool used for this Wiki and UI concepts is [Figma](https://www.figma.com)
