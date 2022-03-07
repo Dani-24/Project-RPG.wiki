@@ -75,7 +75,7 @@ Lord of the Rings(Legolas)
 Goblin Slayer(Elfa Arquera)
 
 ***
-<img width="500" height="394" src="https://www.impactgame.es/WebRoot/StoreES/Shops/63945077/601A/FD45/5917/CC9A/8192/0A0C/6D10/FEE8/x_mafc04291_ml.jpg">
+<img width="200" height="394" src="https://www.impactgame.es/WebRoot/StoreES/Shops/63945077/601A/FD45/5917/CC9A/8192/0A0C/6D10/FEE8/x_mafc04291_ml.jpg">
 Konosuba(Megumin)
 ## Character Sketches
 
