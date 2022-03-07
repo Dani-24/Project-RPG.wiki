@@ -63,7 +63,7 @@ Paint used version: v21H2 for Windows 10
 
 <img width="700" height="394" src="https://noticiast.com/wp-content/uploads/2022/01/1642290539_66_La-leyenda-de-Vox-Machina-%C2%BFQuien-es-Vox-Machina.777:1,smart.jpeg">
 Vox Machina (Grog)
-***
+
 <img width="700" height="394" src="https://i.ytimg.com/vi/REhdDyzbyBY/maxresdefault.jpg">
 Guardians of the Galaxy(Drax)
 
