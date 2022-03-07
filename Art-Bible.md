@@ -78,7 +78,7 @@ Goblin Slayer(Elfa Arquera)
 <img width="400" height="394" src="https://www.impactgame.es/WebRoot/StoreES/Shops/63945077/601A/FD45/5917/CC9A/8192/0A0C/6D10/FEE8/x_mafc04291_ml.jpg">
 Konosuba(Megumin)
 
-<img width="500" height="394" src="https://okdiario.com/guiltybit/wp-content/uploads/2020/10/Genshin-Impact-Build-Mona.jpg">
+<img width="600" height="394" src="https://okdiario.com/guiltybit/wp-content/uploads/2020/10/Genshin-Impact-Build-Mona.jpg">
 Genshin Impact(Mona)
 ## Character Sketches
 
