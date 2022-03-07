@@ -63,7 +63,10 @@ Paint used version: v21H2 for Windows 10
 ## Character Sketches
 
 <img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950306850367238154/Rpg_project_1-8.png_1.png">
-
+<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950307570122391592/Rpg_project_1-7.png.png">
+<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950307759331606558/Rpg_project_1-6.png.png">
+<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950307922729119785/Rpg_project_1-5.png.png">
+<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950308073250127942/Rpg_project_1-1.png.png">
 
 # Links and references
 
