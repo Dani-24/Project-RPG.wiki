@@ -74,6 +74,9 @@ Lord of the Rings(Legolas)
 <img width="500" height="394" src="https://static.wikia.nocookie.net/goblinslayer/images/5/5e/Elfa_anime.png/revision/latest?cb=20181015174624&path-prefix=es">
 Goblin Slayer(Elfa Arquera)
 
+***
+<img width="500" height="394" src="https://static.wikia.nocookie.net/goblinslayer/images/5/5e/Elfa_anime.png/revision/latest?cb=20181015174624&path-prefix=es">
+
 ## Character Sketches
 
 <img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950306850367238154/Rpg_project_1-8.png_1.png">
