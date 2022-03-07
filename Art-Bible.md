@@ -71,7 +71,7 @@ Guardians of the Galaxy(Drax)
 <img width="700" height="394" src="https://fotografias.antena3.com/clipping/cmsimages02/2019/07/29/34F2FAA6-7681-4B7F-81AF-4A783339EDE6/98.jpg?crop=1506,847,x0,y4&width=1900&height=1069&optimize=high&format=webply">
 Lord of the Rings(Legolas)
 
-<img width="700" height="394" src="https://static.wikia.nocookie.net/goblinslayer/images/5/5e/Elfa_anime.png/revision/latest?cb=20181015174624&path-prefix=es">
+<img width="500" height="394" src="https://static.wikia.nocookie.net/goblinslayer/images/5/5e/Elfa_anime.png/revision/latest?cb=20181015174624&path-prefix=es">
 Goblin Slayer(Elfa Arquera)
 
 ## Character Sketches
