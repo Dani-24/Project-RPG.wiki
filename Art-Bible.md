@@ -67,7 +67,7 @@ Vox Machina (Grog)
 <img width="700" height="394" src="https://i.ytimg.com/vi/REhdDyzbyBY/maxresdefault.jpg">
 Guardians of the Galaxy(Drax)
 
-<img width="700" height="394" src="https://noticiast.com/wp-content/uploads/2022/01/1642290539_66_La-leyenda-de-Vox-Machina-%C2%BFQuien-es-Vox-Machina.777:1,smart.jpeg">
+<img width="700" height="394" src="https://fotografias.antena3.com/clipping/cmsimages02/2019/07/29/34F2FAA6-7681-4B7F-81AF-4A783339EDE6/98.jpg?crop=1506,847,x0,y4&width=1900&height=1069&optimize=high&format=webply">
 Lord of the Rings(Legolas)
 
 
