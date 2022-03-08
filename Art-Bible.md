@@ -70,6 +70,8 @@ References for "INSERTE NOMBRE DEL COSA"
 
 ![enemy](https://media.discordapp.net/attachments/793873010335416325/950876405531553862/kirbo_Recortado_final.png)
 
+This Enemy sprite will represent all normal enemies out combat to simplify our work.
+
 # Scenery
 
 ## Concepts & References
