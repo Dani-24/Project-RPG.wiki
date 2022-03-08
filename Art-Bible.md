@@ -10,7 +10,7 @@
   * [Concepts & References](https://github.com/Dani-24/RPG/wiki/Art-Bible#concepts--references)
   * [Scenery Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#scenery-sketches)
     * [Initial zone Design](https://github.com/Dani-24/RPG/wiki/Art-Bible#initial-zone-design)
-    * [Tower & Levels Design](https://github.com/Dani-24/RPG/wiki/Art-Bible#tower--levels-design)
+    * [Tower & Floors Design](https://github.com/Dani-24/RPG/wiki/Art-Bible#tower--floors-design)
     * [Shop Design](https://github.com/Dani-24/RPG/wiki/Art-Bible#shop-design)
     * [Boss Scene Design](https://github.com/Dani-24/RPG/wiki/Art-Bible#boss-scene-design)
 * [Used Software](https://github.com/Dani-24/RPG/wiki/Art-Bible#used-software)
@@ -19,6 +19,8 @@
 # Introduction
 
 Welcome to the Art bible wiki page!
+
+# Characters
 
 ## Characters References
 
@@ -57,6 +59,25 @@ References for "INSERTE NOMBRE DEL COSA"
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950307922729119785/Rpg_project_1-5.png.png"> | Furro |
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950308073250127942/Rpg_project_1-1.png.png"> | Pendejo |
 
+# Enemies
+
+## Enemies References
+
+## Enemies Sketches
+
+# Scenery
+
+## Concepts & References
+
+## Scenery Sketches
+
+## Initial Zone design
+
+## Tower & floors Design
+
+## Shop Design
+
+## Boss Scene Design
 
 # Used Software
 
