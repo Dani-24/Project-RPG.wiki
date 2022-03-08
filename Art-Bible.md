@@ -6,6 +6,7 @@
 * [Enemies](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies)
   * [Enemies References](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies-references)
   * [Enemies Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies-sketches)
+  * [Out Of Combat Enemies](https://github.com/Dani-24/RPG/wiki/Art-Bible#out-of-combat-enemies)
 * [Scenery](https://github.com/Dani-24/RPG/wiki/Art-Bible#scenery)
   * [Concepts & References](https://github.com/Dani-24/RPG/wiki/Art-Bible#concepts--references)
   * [Scenery Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#scenery-sketches)
@@ -64,6 +65,10 @@ References for "INSERTE NOMBRE DEL COSA"
 ## Enemies References
 
 ## Enemies Sketches
+
+## Out of combat Enemies
+
+![enemy](https://media.discordapp.net/attachments/793873010335416325/950876405531553862/kirbo_Recortado_final.png)
 
 # Scenery
 
