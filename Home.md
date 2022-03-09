@@ -32,6 +32,8 @@ Marina Albalà - [Vizalt](https://github.com/Vizalt)
 
 Xavier Lopez - [Xavierlm11](https://github.com/Xavierlm11)
 
+![susImage](https://drive.google.com/file/d/1Ss7srOVoSjceP0bb9ooX0NcP36Str4pE/view?usp=sharing)
+
 # Introduction
 
 This is the RPG Wiki! Check there all our game/project information and plans
