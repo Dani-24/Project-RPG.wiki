@@ -1,6 +1,6 @@
 # Production Plan
 ## Index
-
+[Meetings](https://github.com/Dani-24/RPG/wiki/Production-Plan#Meetings)
 ## Calendar
 ### Meetings
 The progress made and the problems encountered will be reported every 4 days. The meetings are scheduled as much as possible on Saturdays, at the same time as the employees should have accomplished their weekly objective, and on Tuesdays in order to be able to present or ask specific questions about a development part of the project.
