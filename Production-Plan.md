@@ -22,5 +22,7 @@ Our goal is to have the minimum of issues in the production of our videogame. Al
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1esmZoiRLBkYtoWgcZHFMeH0klaOiXMh5zaMYRUFqTcY/edit)
 ## Budget
+![image](https://user-images.githubusercontent.com/70697960/157430386-850105af-5e58-4e59-a995-70675707fdbb.png)
+
 [Budget](https://docs.google.com/spreadsheets/d/1LZfj7nZg3jxECCBSGKRaghdce3Yhy-KssumizDm_Fe8/edit#gid=654222165)
 
