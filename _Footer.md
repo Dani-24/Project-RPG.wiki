@@ -1,1 +1,1 @@
-When the impostor is SUS. TU TU RU TU RUURU TUU.   TURU TU
+Check our lastest version [here](https://github.com/Dani-24/RPG/releases).
