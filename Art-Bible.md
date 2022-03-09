@@ -99,6 +99,9 @@ This Enemy sprite will represent all normal enemies out combat to simplify our w
 
 Another tool used for this Wiki and UI concepts is [Figma](https://www.figma.com)
 
+[LuizMelo on itch.io](https://luizmelo.itch.io/)
+
 [Google Images](https://www.google.es/imghp)
 
 [Pinterest](https://www.pinterest.es)
+
