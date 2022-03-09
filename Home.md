@@ -32,7 +32,7 @@ Marina Albalà - [Vizalt](https://github.com/Vizalt)
 
 Xavier Lopez - [Xavierlm11](https://github.com/Xavierlm11)
 
-![susImage](https://drive.google.com/file/d/1Ss7srOVoSjceP0bb9ooX0NcP36Str4pE/view?usp=sharing)
+![susIconImage](https://media.discordapp.net/attachments/951073529024114708/951073625165922324/Icono_Grupo_Suspicious_Team.png?width=687&height=687)
 
 # Introduction
 
