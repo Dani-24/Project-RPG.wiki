@@ -60,7 +60,7 @@ References for "INSERTE NOMBRE DEL COSA"
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950307922729119785/Rpg_project_1-5.png.png"> | Furro |
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950308073250127942/Rpg_project_1-1.png.png"> | Pendejo |
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/951433005736542208/New_Piskel-1.png.png"> | The Sus |
-![amogus](https://media.discordapp.net/attachments/949257269248421900/949738128451731506/Rpg_project.png)
+
 
 ## Detailed Sketches
 
