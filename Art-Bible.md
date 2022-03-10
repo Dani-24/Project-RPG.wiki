@@ -59,6 +59,7 @@ References for "INSERTE NOMBRE DEL COSA"
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950307759331606558/Rpg_project_1-6.png.png"> | Maga |
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950307922729119785/Rpg_project_1-5.png.png"> | Furro |
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950308073250127942/Rpg_project_1-1.png.png"> | Pendejo |
+|<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/951433005736542208/New_Piskel-1.png.png"> | The Sus |
 ![amogus](https://media.discordapp.net/attachments/949257269248421900/949738128451731506/Rpg_project.png)
 
 ## Detailed Sketches
@@ -70,6 +71,7 @@ References for "INSERTE NOMBRE DEL COSA"
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951059283208970280/unnamed-8.png.png"> | Maga |
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951060387036553216/unnamed-5.png_1.png"> | Asesino |
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950308073250127942/Rpg_project_1-1.png.png"> | Jugador |
+|<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/951433005736542208/New_Piskel-1.png.png"> | The Sus |
 
 # Enemies
 
