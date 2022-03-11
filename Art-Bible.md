@@ -93,6 +93,11 @@ References for "Nehritz"
 | :--------: | :--------: |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951817705277775872/Idle_lanza.png"> | Archer |
 
+
+| Image | Name |
+| :--------: | :--------: |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951819087229624350/Idle_prota_chica.png"> | Girl Player |
+
 # Enemies
 
 ## Enemies References
