@@ -80,7 +80,13 @@ References for "Nehritz"
 | Image | Name |
 | :--------: | :--------: |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951796888338837504/Idle.png"> | Wizard |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951802405958336532/IdleARCHER.png"> | Wizard |
+
+"Rayla"
+
+| Image | Name |
+| :--------: | :--------: |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951803616698720266/Preview.png"> | Archer |
+
 
 
 # Enemies
