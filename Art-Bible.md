@@ -75,7 +75,7 @@ References for "Nehritz"
 
 ## Final Characters
 
-<img width="300" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951796888338837504/Idle.png">
+<img width="290" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951796888338837504/Idle.png">
 
 
 # Enemies
