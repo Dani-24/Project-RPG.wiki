@@ -79,7 +79,7 @@ References for "Nehritz"
 
 | Image | Name |
 | :--------: | :--------: |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951796888338837504/Idle.png"> | Wizard |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951808600878227516/Idlewizard.png"> | Wizard |
 
 "Rayla"
 
