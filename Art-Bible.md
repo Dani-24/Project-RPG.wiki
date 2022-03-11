@@ -25,16 +25,16 @@ Welcome to the Art bible wiki page!
 
 ## Characters References
 
-References for "INSERTE NOMBRE DEL COSA"
+References for "Balghan"
 
 | Image | Name |
 | :--------: | :--------: |
-| <img width="700" height="394" src="https://noticiast.com/wp-content/uploads/2022/01/1642290539_66_La-leyenda-de-Vox-Machina-%C2%BFQuien-es-Vox-Machina.777:1,smart.jpeg"> | Vox Machina (Grog)|
+| <img width="700" height="394" src="https://noticiast.com/wp-content/uploads/2022/01/1642290539_66_La-leyenda-de-Vox-Machina-%C2%BFQuien-es-Vox-Machina.777:1,smart.jpeg"> | Vox Machina(Grog)|
 | <img width="700" height="394" src="https://i.ytimg.com/vi/REhdDyzbyBY/maxresdefault.jpg"> | Guardians of the Galaxy(Drax) |
 
 *** 
 
-References for "INSERTE NOMBRE DEL COSA"
+References for "Rayla"
 
 | Image | Name |
 | :--------: | :--------: |
@@ -43,7 +43,7 @@ References for "INSERTE NOMBRE DEL COSA"
 
 ***
 
-References for "INSERTE NOMBRE DEL COSA"
+References for "Nehritz"
 
 | Image | Name |
 | :--------: | :--------: |
