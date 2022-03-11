@@ -85,7 +85,7 @@ References for "Nehritz"
 
 | Image | Name |
 | :--------: | :--------: |
-|<img width="240" height="280" src="https://cdn.discordapp.com/attachments/818140279147724820/951803616698720266/Preview.png"> | Archer |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951810318219223040/Preview2.png"> | Archer |
 
 
 
