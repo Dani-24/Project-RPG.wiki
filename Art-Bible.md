@@ -73,6 +73,11 @@ References for "Nehritz"
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/950308073250127942/Rpg_project_1-1.png.png"> | Jugador |
 |<img width="320" height="320" src="https://cdn.discordapp.com/attachments/949257269248421900/951433005736542208/New_Piskel-1.png.png"> | The Sus |
 
+## Final Characters
+
+<img width="700" height="394" src="https://cdn.discordapp.com/attachments/818140279147724820/951796888338837504/Idle.png">
+
+
 # Enemies
 
 ## Enemies References
