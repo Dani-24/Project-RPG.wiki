@@ -87,16 +87,24 @@ References for "Nehritz"
 | :--------: | :--------: |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951810318219223040/Preview2.png"> | Archer |
 
-""
+"Dhion"
 
 | Image | Name |
 | :--------: | :--------: |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951817705277775872/Idle_lanza.png"> | Archer |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951817705277775872/Idle_lanza.png"> | Lancer |
 
+"Briar"
 
 | Image | Name |
 | :--------: | :--------: |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951819087229624350/Idle_prota_chica.png"> | Girl Player |
+
+"Rhen"
+
+| Image | Name |
+| :--------: | :--------: |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951880240140009472/Idle_protachicoo.png"> | Boy Player |
+
 
 # Enemies
 
