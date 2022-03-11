@@ -103,7 +103,7 @@ References for "Nehritz"
 
 | Image | Name |
 | :--------: | :--------: |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951880240140009472/Idle_protachicoo.png"> | Boy Player |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
 
 
 # Enemies
