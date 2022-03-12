@@ -68,22 +68,22 @@ References for "Dhion"
 
 | Image | Name |
 | :--------: | :--------: |
-| <img width="400" height="394" src="https://static.wikia.nocookie.net/gen-impact/images/b/b4/Carta_de_personaje_Shenhe.png/revision/latest?cb=20211122100235&path-prefix=es"> | Shenhe(Genshin Impact) |
-| <img width="700" height="394" src="https://static.wikia.nocookie.net/eldragonverde/images/4/47/Gandalf.png/revision/latest/scale-to-width-down/250?cb=20121217202035&path-prefix=es"> | Gandalf(Lord of the Rings) |
+| <img width="200" height="394" src="https://static.wikia.nocookie.net/gen-impact/images/b/b4/Carta_de_personaje_Shenhe.png/revision/latest?cb=20211122100235&path-prefix=es"> | Shenhe(Genshin Impact) |
+| <img width="700" height="394" src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nidalee_0.jpg"> | Nidalee(League of Legends) |
 
 References for "Briar"
 
 | Image | Name |
 | :--------: | :--------: |
-| <img width="400" height="394" src="https://panoramacultural.com.co/images/stories/merlinelmago-2013pp.jpg"> | Merlín(Rey Arturo) |
-| <img width="700" height="394" src="https://static.wikia.nocookie.net/eldragonverde/images/4/47/Gandalf.png/revision/latest/scale-to-width-down/250?cb=20121217202035&path-prefix=es"> | Gandalf(Lord of the Rings) |
+| <img width="400" height="394" src="https://i.pinimg.com/originals/54/91/9d/54919d90ad9a0c20c323d544c6b5952c.jpg"> | Aelin Galathynius(Trono de Cristal) |
+| <img width="700" height="394" src="https://static.wikia.nocookie.net/acourtofthornsandroses/images/9/91/Valkyries.jpg/revision/latest?cb=20210723045848"> | Valkirias(Acotar) |
 
 References for "Rhen"
 
 | Image | Name |
 | :--------: | :--------: |
-| <img width="400" height="394" src="https://panoramacultural.com.co/images/stories/merlinelmago-2013pp.jpg"> | Merlín(Rey Arturo) |
-| <img width="700" height="394" src="https://static.wikia.nocookie.net/eldragonverde/images/4/47/Gandalf.png/revision/latest/scale-to-width-down/250?cb=20121217202035&path-prefix=es"> | Gandalf(Lord of the Rings) |
+| <img width="400" height="394" src="https://ih1.redbubble.net/image.1811730512.4088/pp,840x830-pad,1000x1000,f8f8f8.jpg"> | Tartaglia(Genshin Impact) |
+| <img width="700" height="394" src="https://i.3djuegos.com/juegos/1777/pokemon_diamond__pearl/fotos/maestras/pokemon_diamond__pearl-297088.jpg"> | Protagonista(Pokemon Diamante) |
 
 ## Character Sketches
 
