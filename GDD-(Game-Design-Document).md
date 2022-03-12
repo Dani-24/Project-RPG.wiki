@@ -8,7 +8,9 @@ This is a 2D RPG game in which you write your own story. That's a lie, because i
 Played by one player and an AI controlled by the machine.
 ## 1.3. Game pillars
 Progression: the player improves as the game progresses: level progression, stats improve, better equipment...
+
 Customization: each player can have his own style as they are able to build as they want choosing their equipment, abilities and stats...
+
 Combat: the combat will be a main part of the game.
 Exploration: exploring all the tower floors will be essential for good progress.
 # 2.	Narrative Structure (Reiss Story)
