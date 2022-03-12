@@ -25,7 +25,9 @@ The characters will have an important impact on the player and on the story.
 # 3.	Look and Feel:
 Define the artistic style of the game
 
-![Si](https://cdn.discordapp.com/attachments/949257269248421900/951038302436327454/unnamed.png)
+![](https://cdn.discordapp.com/attachments/949257269248421900/951038302436327454/unnamed.png)
+
+![](https://cdn.discordapp.com/attachments/865887682718466049/952331540128473138/Slimes.png)
 
 ## 3.1. References
 Images to get an idea of the style.
@@ -74,11 +76,12 @@ The luggage is kept when you die.
 When the player collides with an enemy, a combat starts.
 If all the characters of the group die, you return to the previous checkpoint and the enemies reappear.
 
-
+![](https://cdn.discordapp.com/attachments/774419181763821609/952254164145172490/esquema_mapa.png)
 
 
 # 10.	Mechanics
 The game will be in 2D seen from above, the player will see the structure of the floor but will only be able to identify the elements near him.
+
 
 
 There are two mechanical bases some of which are exploration and others combat.
@@ -98,19 +101,97 @@ In this section we will describe the characters, enemies and entities that make 
 
 In the game there are characters with affinities to different elements that are strong and weak to other elements. Below is an outline of how it looks like:
 
+## 11.2. Character faces
 
+![](https://cdn.discordapp.com/attachments/865887682718466049/952342971397845012/Actor1RMMZ.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952342971599187988/Actor2RMMZ.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952342971800510464/Actor3RMMZ3.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952343560068399124/Actor1RMVX.bmp)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952343560068399124/Actor1RMVX.bmp)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952343560492032010/Actor3RMVX.png)
 
-## 11.1. Generic animated characters
+## 11.2. Male protagonist 
 11.1.1. Description
-In general he likes to eat a lot, he has a tremendous liking to fix everything to putasos. When he gets very angry (they kill his corduroys) he suffers a transformation and becomes very broken.
+
+
 
 11.1.2. Image
-ª
-11.1.3. Attributes
-Health: 100
-Damage: 25
-Speed: 5 m/s
-Tula?: 3cm (What titan)
+
+![](https://cdn.discordapp.com/attachments/865887682718466049/952336465776492604/Attack.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952336465994604584/Dash.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952336466191745024/Death.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952336466418233384/Fall.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952336466724392971/Idle.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952336466925715457/Jump.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952336467328401438/Take_Hit.png)
+
+
+
+## 11.2. Female protagonist 
+11.1.1. Description
+
+
+
+11.1.2. Image
+
+![](https://media.discordapp.net/attachments/865887682718466049/952337950933418024/Attack1.png)
+![](https://media.discordapp.net/attachments/865887682718466049/952337951143104552/Attack2.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952337951336046592/Death.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952337951554166844/Fall.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952337951755489330/Idle.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952337952112017438/Jump.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952337952338493520/Run.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952337952569192459/Take_Hit.png)
+
+## 11.2. Wizard 
+11.1.1. Description
+
+
+11.1.2. Image
+
+![](https://cdn.discordapp.com/attachments/865887682718466049/952338917003239484/Attack1.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952338938218033212/Attack2.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952338938419376178/Death.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952338938658422854/Fall.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952338938863951902/Hit.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952338939077877780/Idle.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952338939316932628/Jump.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952338939543449631/Run.png)
+
+## 11.2. Lancer
+11.1.1. Description
+
+
+11.1.2. Image
+
+![](https://cdn.discordapp.com/attachments/865887682718466049/952339864458760302/Attack1.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952339864681062470/Attack2.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952339865180200960/Attack3.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952339865549287494/Death.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952339865767407707/Fall.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952339866170064906/Idle.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952339866358800454/Jump.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952339866685948005/Run.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952339894368366682/Spear_move.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952339894909427723/Take_hit.png)
+
+## 11.2. Archer
+11.1.1. Description
+
+
+11.1.2. Image
+
+![](https://cdn.discordapp.com/attachments/865887682718466049/952341975217102848/Attack.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952341975489708072/Death.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952341975691042958/Fall.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952341975896559688/Get_Hit.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952341976118870086/Idle.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952341976303415337/Jump.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952341976504750150/Run.png)
+
+## 11.10. Items
+
+![](https://cdn.discordapp.com/attachments/865887682718466049/952335182218788924/1_-_Transparent_Icons.png)
 
 # 12.	Controls
 
@@ -122,13 +203,13 @@ Inventory    Tab                         Select
 # 13.	Level design
 The game has a total of twenty levels, each level represents a floor of the tower and will follow a linear order. Every five floors there will be a boss fight and the next floor will be a rest floor that will serve as a checkpoint and for upgrading the characters.
 
-## Ciudad inicial
+## Initial settlement
 
-## Piso 1
+## Floor 1
 
-## Piso 2
+## Floor 2
 
-## Piso 3
+## Floor 3
 
 # 14.	Budget
 
