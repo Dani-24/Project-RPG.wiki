@@ -346,5 +346,7 @@ private:
 # Links and references
 
 [xDeviruchi - RPG Music Pack](https://xdeviruchi.itch.io/8-bit-fantasy-adventure-music-pack)
+
 [Jakim - Valium Candies](https://www.youtube.com/watch?v=7OhJdz2lKUE)
+
 [DSI shop theme remastered](https://www.youtube.com/watch?v=VsGQ-O9lEcA)
