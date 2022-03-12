@@ -62,9 +62,9 @@ Sound effects used in this project:
 | Load | [fx_load](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_load.wav?raw=true) | Loading Game Sfx |
 | Save | [fx_save](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_save.wav?raw=true) | Saving Game Sfx |
 | _**Items Sfx**_ |
-| Use | [fx_items_use](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_items_use.wav?raw=true) | Use an item Sfx |
-| Heal | [fx_items_heal](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_items_heal.wav?raw=true) | Heal a character Sfx |
-| Key | [fx_items_key](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_items_key.wav?raw=true) | Get / Use a key Sfx |
+| Use | [fx_items_use](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_item_use.wav?raw=true) | Use an item Sfx |
+| Heal | [fx_items_heal](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_item_heal.wav?raw=true) | Heal a character Sfx |
+| Key | [fx_items_key](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_item_key.wav?raw=true) | Get / Use a key Sfx |
 | _**Character Sfx**_ |
 | Phone | [fx_character_phone](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_character_phone.wav?raw=true) | Character Phone sfx |
 | Die | [fx_character_die](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_character_die.wav?raw=true) | Sfx for party member death |
