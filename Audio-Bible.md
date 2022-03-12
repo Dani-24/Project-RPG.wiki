@@ -28,8 +28,22 @@ The following list shows all the audio files used in this project:
 
 | Name | Audio File | Description |
 | :--------: | :--------: | :---------: |
-| Spy | [music_spy](https://github.com/Dani-24/RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_spy.ogg?raw=true) | This will be the game main theme |
-| Test | [music_test](https://github.com/Dani-24/RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_test.ogg?raw=true) | This is a sample sound just for testing |
+| _**GUI Themes**_ |
+| Title | [music_title](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_title.ogg?raw=true) | This will be the game main theme |
+| Settings | [music_settings](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_settings.ogg?raw=true) | Settings menu background music |
+| Credits | [music_credits](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_credits.ogg?raw=true) | This theme will be displayed on credits |
+| _**Scene Themes**_ |
+| Tutorial | [music_tutorial](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_tutorial.ogg?raw=true) | Music for the tutorial BG |
+| Floors Low | [music_floors_low](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_floors_low.ogg?raw=true) | Background music for the lower tower floors |
+| Floors Mid | [music_floors_mid](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_floors_mid.ogg?raw=true) | Background music for the middle tower floors |
+| Floors Top | [music_floors_top](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_floors_top.ogg?raw=true) | Background music for the upper tower floors |
+| Floors Checkpoint | [music_floors_checkpoint](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_floors_checkpoint.ogg?raw=true) |Background music for the chill / shop / checkpoints tower floors  |
+| _**Battle Themes**_ |
+| Battle | [music_battle](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_battle.ogg?raw=true) | Default battle theme |
+| Tutorial Battle | [music_battle_tutorial](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_battle_tutorial.ogg?raw=true) | Tutorial battle music |
+| Battle Boss | [music_battle_boss](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_battle_boss.ogg?raw=true) | Default battle theme for bosses |
+| _**Additional themes**_ |
+| Game Over | [music_game_over](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_game_over.ogg?raw=true) | Theme that will be displayed in case that you die |
 
 ## Sound Effects
 
@@ -37,7 +51,30 @@ Sound effects used in this project:
 
 | Name | Audio File | Description |
 | :--------: | :--------: | :---------: |
-| Sfx | [sfx](https://github.com/Dani-24/RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/sfx.wav?raw=true) | Default sfx for testing | 
+| _**GUI Sfx**_ |
+| Back | [fx_select_back](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_select_back.wav?raw=true) | HUD buttons sfx |
+| Confirm | [fx_select_confirm](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_select_back.wav?raw=true) | HUD buttons sfx |
+| Next | [fx_select_next](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_select_next.wav?raw=true) | HUD buttons sfx |
+| _**Scene Sfx**_ |
+| Activate | [fx_scene_activate](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_scene_activate.wav?raw=true) | Sfx for scene puzzles |
+| Door | [fx_scene_door](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_scene_door.wav?raw=true) | Sfx for doors |
+| _**Save / Load Sfx**_ |
+| Load | [fx_load](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_load.wav?raw=true) | Loading Game Sfx |
+| Save | [fx_save](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_save.wav?raw=true) | Saving Game Sfx |
+| _**Items Sfx**_ |
+| Use | [fx_items_use](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_items_use.wav?raw=true) | Use an item Sfx |
+| Heal | [fx_items_heal](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_items_heal.wav?raw=true) | Heal a character Sfx |
+| Key | [fx_items_key](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_items_key.wav?raw=true) | Get / Use a key Sfx |
+| _**Character Sfx**_ |
+| Phone | [fx_character_phone](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_character_phone.wav?raw=true) | Character Phone sfx |
+| Die | [fx_character_die](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_character_die.wav?raw=true) | Sfx for party member death |
+| _**Attack Sfx**_ |
+| Hit | [fx_attack_hit](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_attack_hit.wav?raw=true) | Hit Sfx |
+| Hit 2 | [fx_attack_hit_2](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_attack_hit_2.wav?raw=true) | Hit Sfx variation |
+| Hit 3 | [fx_attack_hit_3](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_attack_hit_3.wav?raw=true) | Hit Sfx variation |
+| Explosion | [fx_attack_explosion](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_attack_explosion.wav?raw=true) | Explosion sfx |
+| Explosion 2 | [fx_attack_explosion_2](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_attack_explosion_2.wav?raw=true) | Explosion sfx variation |
+| Fire | [fx_attack_fire](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/sfx/fx_attack_fire.wav?raw=true) | Fire attack sfx |
 
 # Audio Integration 
 
@@ -308,4 +345,6 @@ private:
 
 # Links and references
 
-Enlaces aquí!
+[xDeviruchi - RPG Music Pack](https://xdeviruchi.itch.io/8-bit-fantasy-adventure-music-pack)
+[Jakim - Valium Candies](https://www.youtube.com/watch?v=7OhJdz2lKUE)
+[DSI shop theme remastered](https://www.youtube.com/watch?v=VsGQ-O9lEcA)
