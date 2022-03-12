@@ -1,4 +1,4 @@
-# Welcome to the Suspicious Team RPG wiki!
+# Welcome to the Project RPG wiki!
 
 Hola! soy Vince con Slap-Chop, y esto te VA a, faascinar!
 
