@@ -32,8 +32,9 @@ Define the artistic style of the game
 ## 3.1. References
 Images to get an idea of the style.
 
-
-
+![](https://img.interempresas.net/fotos/2928265.jpeg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR9CxJNdrSneMzMK3lKMWhGT_M0XWpXAhbNLirr3xEekHLHi5gw3-uW_vupYfX_TRuT3E&usqp=CAU)
+![](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/styles/1200/public/media/image/2017/05/rpg-maker_0.png?itok=BMtMjGc0)
 
 
 
@@ -51,10 +52,10 @@ The combat HUD:
 - Character turns
 - Information on what is happening in combat 
 # 5.	Features 
-Elemental system
-Each character has unique abilities
-Pass different floors and puzzles
-Original story 
+- Elemental system
+- Each character has unique abilities
+- Pass different floors and puzzles
+- Original story 
 
 # 6.	Objectius
 
@@ -101,7 +102,7 @@ In this section we will describe the characters, enemies and entities that make 
 
 In the game there are characters with affinities to different elements that are strong and weak to other elements. Below is an outline of how it looks like:
 
-## 11.2. Character faces
+## 11.1. Character faces
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952342971397845012/Actor1RMMZ.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952342971599187988/Actor2RMMZ.png)
@@ -111,11 +112,11 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952343560492032010/Actor3RMVX.png)
 
 ## 11.2. Male protagonist 
-11.1.1. Description
+11.2.1. Description
 
 
 
-11.1.2. Image
+11.2.2. Image
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952336465776492604/Attack.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952336465994604584/Dash.png)
@@ -127,12 +128,12 @@ In the game there are characters with affinities to different elements that are 
 
 
 
-## 11.2. Female protagonist 
-11.1.1. Description
+## 11.3. Female protagonist 
+11.3.1. Description
 
 
 
-11.1.2. Image
+11.3.2. Image
 
 ![](https://media.discordapp.net/attachments/865887682718466049/952337950933418024/Attack1.png)
 ![](https://media.discordapp.net/attachments/865887682718466049/952337951143104552/Attack2.png)
@@ -143,11 +144,11 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952337952338493520/Run.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952337952569192459/Take_Hit.png)
 
-## 11.2. Wizard 
-11.1.1. Description
+## 11.4. Wizard 
+11.4.1. Description
 
 
-11.1.2. Image
+11.4.2. Image
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952338917003239484/Attack1.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952338938218033212/Attack2.png)
@@ -158,11 +159,11 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952338939316932628/Jump.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952338939543449631/Run.png)
 
-## 11.2. Lancer
-11.1.1. Description
+## 11.5. Lancer
+11.5.1. Description
 
 
-11.1.2. Image
+11.5.2. Image
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952339864458760302/Attack1.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952339864681062470/Attack2.png)
@@ -175,11 +176,11 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952339894368366682/Spear_move.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952339894909427723/Take_hit.png)
 
-## 11.2. Archer
-11.1.1. Description
+## 11.6. Archer
+11.6.1. Description
 
 
-11.1.2. Image
+11.6.2. Image
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952341975217102848/Attack.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952341975489708072/Death.png)
@@ -188,6 +189,25 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952341976118870086/Idle.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952341976303415337/Jump.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952341976504750150/Run.png)
+
+## 11.Enemyes
+
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347776887435334/Bat_Sprite_Sheet.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952348667216560169/Attack3.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952348667531116605/projectile_sprite.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952348895260860476/Attack3.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952348895441219604/Bomb_sprite.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952349372379713617/Attack3.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952349372564254750/Sword_sprite.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952349587782373417/Attack3.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952349587987918868/Projectile_sprite.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347901953200190/Attack.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347902200647801/Death.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347902406180874/Get_Hit.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347902624280637/Idle.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347902934675506/Walk.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952346791850950666/sorcerer_villain.png)
+![](https://media.discordapp.net/attachments/865887682718466049/952347531474530334/Bringer-of-Death-SpritSheet.png?width=1055&height=701)
 
 ## 11.10. Items
 
