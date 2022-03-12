@@ -54,7 +54,7 @@ References for "Julian"
 
 | Image | Name |
 | :--------: | :--------: |
-| <img width="400" height="394" src="https://1.bp.blogspot.com/-oFZChXVhDnY/XvptZK19eLI/AAAAAAAAEm0/xVglf3MYFSMm4p1MZqio10-ymQ1XIuE-wCK4BGAsYHg/s820/Introducci%25C3%25B3n%2Ba%2Blas%2Bclases%2Bde%2BDungeons%2B%2526%2BDragons%2B-%2BEl%2BCl%25C3%25A9rigo%2B-%2BEnano.jpg"> | Clerigo(D&D) |
+| <img width="450" height="394" src="https://1.bp.blogspot.com/-oFZChXVhDnY/XvptZK19eLI/AAAAAAAAEm0/xVglf3MYFSMm4p1MZqio10-ymQ1XIuE-wCK4BGAsYHg/s820/Introducci%25C3%25B3n%2Ba%2Blas%2Bclases%2Bde%2BDungeons%2B%2526%2BDragons%2B-%2BEl%2BCl%25C3%25A9rigo%2B-%2BEnano.jpg"> | Clerigo(D&D) |
 | <img width="700" height="394" src="https://okdiario.com/guiltybit/wp-content/uploads/2020/10/Genshin-Impact-Build-Mona.jpg"> | Genshin Impact(Mona) |
 
 References for "Valion"
@@ -76,7 +76,7 @@ References for "Briar"
 | Image | Name |
 | :--------: | :--------: |
 | <img width="350" height="400" src="https://i.pinimg.com/originals/54/91/9d/54919d90ad9a0c20c323d544c6b5952c.jpg"> | Aelin Galathynius(Trono de Cristal) |
-| <img width="500" height="394" src="https://static.wikia.nocookie.net/acourtofthornsandroses/images/9/91/Valkyries.jpg/revision/latest?cb=20210723045848"> | Valkirias(Acotar) |
+| <img width="600" height="394" src="https://static.wikia.nocookie.net/acourtofthornsandroses/images/9/91/Valkyries.jpg/revision/latest?cb=20210723045848"> | Valkirias(Acotar) |
 
 References for "Rhen"
 
