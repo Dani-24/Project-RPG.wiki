@@ -24,7 +24,7 @@ The characters will have an important impact on the player and on the story.
 
 # 3.	Look and Feel:
 Define the artistic style of the game
- 
+ ![Si](https://cdn.discordapp.com/attachments/949257269248421900/951038302436327454/unnamed.png)
 
 ## 3.1. References
 Images to get an idea of the style.
