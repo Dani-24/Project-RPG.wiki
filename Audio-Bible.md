@@ -42,7 +42,7 @@ The following list shows all the audio files used in this project:
 | Battle | [music_battle](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_battle.ogg?raw=true) | Default battle theme |
 | Tutorial Battle | [music_battle_tutorial](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_battle_tutorial.ogg?raw=true) | Tutorial battle music |
 | Battle Boss | [music_battle_boss](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_battle_boss.ogg?raw=true) | Default battle theme for bosses |
-| _**Additional themes**_ |
+| _**Additional Themes**_ |
 | Game Over | [music_game_over](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/audio/music/music_game_over.ogg?raw=true) | Theme that will be displayed in case that you die |
 
 ## Sound Effects
