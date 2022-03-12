@@ -112,7 +112,7 @@ Speed: 5 m/s
 Tula?: 3cm (What titan)
 
 # 12.	Controls
-Keyboard                    Controller
+             Keyboard                    Controller
 
 Moviment     Player W, A, S, D           Left Joystick
 Inventory    Tab                         Select
