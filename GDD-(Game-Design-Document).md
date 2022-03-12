@@ -122,6 +122,14 @@ Inventory    Tab                         Select
 # 13.	Level design
 The game has a total of twenty levels, each level represents a floor of the tower and will follow a linear order. Every five floors there will be a boss fight and the next floor will be a rest floor that will serve as a checkpoint and for upgrading the characters.
 
+## Ciudad inicial
+
+## Piso 1
+
+## Piso 2
+
+## Piso 3
+
 # 14.	Budget
 
 
