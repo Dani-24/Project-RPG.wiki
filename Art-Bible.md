@@ -75,8 +75,8 @@ References for "Briar"
 
 | Image | Name |
 | :--------: | :--------: |
-| <img width="400" height="394" src="https://i.pinimg.com/originals/54/91/9d/54919d90ad9a0c20c323d544c6b5952c.jpg"> | Aelin Galathynius(Trono de Cristal) |
-| <img width="700" height="394" src="https://static.wikia.nocookie.net/acourtofthornsandroses/images/9/91/Valkyries.jpg/revision/latest?cb=20210723045848"> | Valkirias(Acotar) |
+| <img width="350" height="400" src="https://i.pinimg.com/originals/54/91/9d/54919d90ad9a0c20c323d544c6b5952c.jpg"> | Aelin Galathynius(Trono de Cristal) |
+| <img width="500" height="394" src="https://static.wikia.nocookie.net/acourtofthornsandroses/images/9/91/Valkyries.jpg/revision/latest?cb=20210723045848"> | Valkirias(Acotar) |
 
 References for "Rhen"
 
