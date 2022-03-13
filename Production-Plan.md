@@ -43,6 +43,6 @@ We have made an estimate of the cost of the project by paying all the members of
 
 In total, the project would cost 26,352 euros including fixed payment and weekly time pay for 16 weeks (4 month).
 
-![image](https://user-images.githubusercontent.com/70697960/157430386-850105af-5e58-4e59-a995-70675707fdbb.png)
+![image](https://user-images.githubusercontent.com/70697960/158082865-cbda11f0-b940-40a5-9b33-5f3c91137641.png)
 
 Link to the Budget [[Click Here]](https://docs.google.com/spreadsheets/d/1LZfj7nZg3jxECCBSGKRaghdce3Yhy-KssumizDm_Fe8/edit#gid=654222165)
