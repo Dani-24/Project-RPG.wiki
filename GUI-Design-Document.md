@@ -80,7 +80,7 @@ The purpose of this document is to show the different concepts we will use for t
 | Heal item list | There will be a list of life items with the quantity available. |
 | Item selected & description | a picture of the object is shown in large format with a description of what it does. |
 | ![image](https://user-images.githubusercontent.com/79161102/158083530-6dea8062-3c2c-49ae-ac42-01c3a0ca6541.png) | The white square indicates which tab is being selected |
-|  |  |
+| X | Returns to the pause menu |
 
 | **Scene** | **Sketch/Diagram** |  
 | :--------: | :--------: | 
