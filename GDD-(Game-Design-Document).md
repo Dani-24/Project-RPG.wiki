@@ -284,9 +284,9 @@ Some level designs
 ### Levels
 | Level | Image |
 | :--------: | :---------: |
-| Floor 1 | ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445107290112/Nivell_1.png) |
-| Floor 2 | ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445325410324/Nivell_2.png) |
+| Floor 1 | ![](https://cdn.discordapp.com/attachments/949257269248421900/952700542667325480/Nivel_1.png) |
+| Floor 2 | ![](https://cdn.discordapp.com/attachments/949257269248421900/952700542914813982/Nivel_2.png) |
 | Floor 3 | ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445811920936/Nivell_3.png) |
 | Floor 3 solution | ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445568667648/Nivell_3_solucio_puzzle.png) |
 |  | For this level, the player have to press the tiles of the last room in the correct order (the order in which you find the colored slimes in the first 4 rooms) for open the door to the next level. |
-| Floor 4 | ![](https://cdn.discordapp.com/attachments/774419181763821609/952512444893392936/Nivell_4.png) |
+| Floor 4 | ![](https://cdn.discordapp.com/attachments/949257269248421900/952700543149703208/Nivel_4.png) |
