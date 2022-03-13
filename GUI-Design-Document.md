@@ -39,9 +39,19 @@ The purpose of this document is to show the different concepts we will use for t
 ![in game](https://user-images.githubusercontent.com/79161102/158043510-ab111659-0f6f-42f0-83bf-c4597e72c32e.png)
 
 ***
+* HUD while main chracter talks
+
+![text](https://user-images.githubusercontent.com/79161102/158062116-6f2557f9-da11-4413-a21c-27f14bf81ec4.png)
+
+* HUD while another chracter talks
+
+![chartext](https://user-images.githubusercontent.com/79161102/158062154-0ba1670a-a4f1-436b-821b-61ba0a556829.png)
+
+
+***
 
 * Pause menu in game
-![Pause menu](https://user-images.githubusercontent.com/79161102/158043514-665fbb44-7b36-4a06-8f47-489a51af1c03.png)
+![pause](https://user-images.githubusercontent.com/79161102/158061499-33b0e5a1-b9ed-476b-af43-4e12c3af03fe.png)
 
 ***
 
