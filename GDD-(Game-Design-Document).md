@@ -95,13 +95,20 @@ Climb to the top of the highest tower.
 
 # 7.	Gameplay Structure 
 There is a citadel around the tower with different stores and points of interest.
-Once the player enters the tower, he/she goes through the floors finding new objects and leveling up. If you die or leave the tower, your progress is lost and you must start again from the second floor.
+
+Once the player enters the tower, he/she goes through the floors finding new objects and leveling up. If you die or leave the tower, your progress is lost and you must start again from the first floor.
+
 As you progress through the story, different characters will be added to your team.
+
 When you reach a certain floor the player must face a boss. After finishing with the boss the next floor serves as a checkpoint: from there if you leave the tower or die, that room is the new starting point.
-The game has 2 types of coins, (crystals*) and gold, which are obtained by defeating enemies and by the tower. 
+
+The game has 2 types of coins, (crystals*) and gold, which are obtained by defeating enemies and for the tower.
+ 
 The gold is used to buy in the different stores, either outside the tower or inside. This currency is lost when you die.
+
 The crystals are used to improve the stats of your characters in the checkpoint rooms. This currency is kept even if you die.
-The luggage is kept when you die.
+
+The equipment is kept when you die.
 
 *Crystals: name to be decided, this is provisional.
 
