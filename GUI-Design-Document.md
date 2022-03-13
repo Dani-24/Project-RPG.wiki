@@ -74,7 +74,7 @@ The purpose of this document is to show the different concepts we will use for t
 
 | **Scene** | **Sketch/Diagram** |  
 | :--------: | :--------: | 
-| Inventory | ![inventory](https://user-images.githubusercontent.com/79161102/158074572-60cb0534-8a06-49eb-8824-5f7a27bbe685.png) | 
+| Inventory | ![inventory](https://user-images.githubusercontent.com/79161102/158084060-023bd70a-7131-4379-b2ac-55157a3ec61f.png) | 
 | **Layout** | **Description** | 
 | At the Left | Displays the status information of the equipment. |
 | Heal item list | There will be a list of life items with the quantity available. |
