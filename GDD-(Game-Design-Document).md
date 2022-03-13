@@ -5,6 +5,8 @@
    * [1.3. Game pillars](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1.3.-Game-pillars)
 
 
+* [13.	Level design](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#13.-Level-design)
+
 # 1. Game concept
 (Whatever the game is called), is an RPG game where we will be immersed in a fantastic adventure where the protagonist has to climb to the top of the Tower.
 
