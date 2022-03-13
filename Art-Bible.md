@@ -175,6 +175,25 @@ References for "Rhen"
 
 This Enemy sprite sheet will represent all normal enemies out combat to simplify our work.
 
+## Enemies Sprites
+
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347776887435334/Bat_Sprite_Sheet.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952348667216560169/Attack3.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952348667531116605/projectile_sprite.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952348895260860476/Attack3.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952348895441219604/Bomb_sprite.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952349372379713617/Attack3.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952349372564254750/Sword_sprite.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952349587782373417/Attack3.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952349587987918868/Projectile_sprite.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347901953200190/Attack.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347902200647801/Death.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347902406180874/Get_Hit.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347902624280637/Idle.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952347902934675506/Walk.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952346791850950666/sorcerer_villain.png)
+![](https://media.discordapp.net/attachments/865887682718466049/952347531474530334/Bringer-of-Death-SpritSheet.png?width=1055&height=701)
+
 # Scenery
 
 ## Concepts & References
