@@ -93,7 +93,7 @@ References for "Rhen"
 | Image | Name |
 | :--------: | :--------: |
 | <img width="400" height="394" src="https://ih1.redbubble.net/image.1811730512.4088/pp,840x830-pad,1000x1000,f8f8f8.jpg"> | Tartaglia(Genshin Impact) |
-| <img width="700" height="394" src="https://static.wikia.nocookie.net/fairytail/images/4/45/Loke_perfil.png/revision/latest?cb=20141019001204&path-prefix=es"> |Loki(Fairy Tail) |
+| <img width="400" height="394" src="https://static.wikia.nocookie.net/fairytail/images/4/45/Loke_perfil.png/revision/latest?cb=20141019001204&path-prefix=es"> |Loki(Fairy Tail) |
 
 ## Character Sketches
 
