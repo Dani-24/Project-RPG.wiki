@@ -1,5 +1,6 @@
 # Index
 * [Introduction](https://github.com/Dani-24/RPG/wiki/Art-Bible#introduction)
+* [Moodborad](https://github.com/Dani-24/RPG/wiki/Art-Bible#moodboard)
 * [Characters](https://github.com/Dani-24/RPG/wiki/Art-Bible#characters)
   * [Character References](https://github.com/Dani-24/RPG/wiki/Art-Bible#characters-references)
   * [Character Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#character-sketches)
@@ -24,6 +25,10 @@ Welcome to the Art bible wiki page!
 # Art Style
 
 ![](https://cdn.discordapp.com/attachments/818140279147724820/952526019112366090/Sin_titulo_3.png)
+
+# Moodboard
+
+![](https://cdn.discordapp.com/attachments/818140279147724820/952645349149929532/moodboard.png)
 
 # Characters
 
