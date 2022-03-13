@@ -21,6 +21,10 @@
 
 Welcome to the Art bible wiki page!
 
+# Art Style
+
+![](https://cdn.discordapp.com/attachments/818140279147724820/952526019112366090/Sin_titulo_3.png)
+
 # Characters
 
 ## Characters References
@@ -212,26 +216,22 @@ This Enemy sprite sheet will represent all normal enemies out combat to simplify
 
 ## Scenery Sketches
 
-| Image | Name |
-| :--------: | :--------: |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
+
 
 ## Initial Zone design
 
-| Image | Name |
-| :--------: | :--------: |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
+
 
 ## Tower & floors Design
 
-| Image | Name |
-| :--------: | :--------: |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
+![](https://cdn.discordapp.com/attachments/818140279147724820/952524186809667605/Sin_titulo_1.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759271133214/Interior.png)
 
 ## Environment Sprites
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759975788554/Solaria_Demo_Update_01_32.png)
-![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
+![](https://cdn.discordapp.com/attachments/818140279147724820/952524901200322590/Sin_titulo_2.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759271133214/Interior.png)
 
 ## Shop Design
