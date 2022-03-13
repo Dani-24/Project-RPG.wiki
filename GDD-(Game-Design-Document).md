@@ -1,11 +1,18 @@
 # Index
 * [1. Game concept](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1-game-concept)
-   * [1.1. Genre](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1.1.-Genre)
-   * [1.2. Players](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1.2.-Players)
-   * [1.3. Game pillars](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1.3.-Game-pillars)
+   * [1.1. Genre](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#11-genre)
+   * [1.2. Players](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#12-players)
+   * [1.3. Game pillars](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#13-game-pillars)
+* [2.	Narrative Structure](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#2narrative-structure)
+* [3. Look and Feel](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#3look-and-feel)
+   * [3.1. References](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#3look-and-feel)
+* [4.	User Interface](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#4user-interface)
+* [5.	Features](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#5features)
+* [6.	Objectius](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#6objectius)
+* [7.	Gameplay Structure](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#7gameplay-structure)
+* [8.	Rules](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#8rules)
+* [8.	Rules](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#8rules)
 
-
-* [13.	Level design](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#13.-Level-design)
 
 # 1. Game concept
 (Whatever the game is called), is an RPG game where we will be immersed in a fantastic adventure where the protagonist has to climb to the top of the Tower.
@@ -22,7 +29,7 @@ Customization: each player can have his own style as they are able to build as t
 Combat: the combat will be a main part of the game.
 
 Exploration: exploring all the tower floors will be essential for good progress.
-# 2.	Narrative Structure (Reiss Story)
+# 2.	Narrative Structure
 The game will have a general narrative structure: it starts by introducing the main character (introduction), then the development and finally the denouement.
 
 The main story begins with the death of our protagonist. He is given another chance and is reincarnated in another world where there is a Tower, if he/she manages to overcome all the challenges of the tower and get out alive, he will be able to revive in his old world.
@@ -31,7 +38,7 @@ Throughout his ascent through the tower, the player will meet different characte
 
 The characters will have an important impact on the player and on the story.
 
-# 3.	Look and Feel:
+# 3.	Look and Feel
 It has a retro style like in the old games and with vivid colors
 
 ![](https://cdn.discordapp.com/attachments/949257269248421900/951038302436327454/unnamed.png)
@@ -89,7 +96,7 @@ The luggage is kept when you die.
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952254164145172490/esquema_mapa.png)
 
 
-# 10.	Mechanics
+# 9.	Mechanics
 The game will be in 2D seen from above, the player will see the structure of the floor but will only be able to identify the elements near him.
 
 
@@ -106,12 +113,12 @@ Combat mechanics:
 - Combined attacks: very powerful attacks performed between 2 characters, certain requirements must be met to be performed, e.g.: charge a bar by inflicting and receiving damage.
 - Change weapons 
 - Run away
-# 11.	Entities
+# 10.	Entities
 In this section we will describe the characters, enemies and entities that make up the game's world.
 
 In the game there are characters with affinities to different elements that are strong and weak to other elements. Below is an outline of how it looks like:
 
-## 11.1. Character faces and walking
+## 10.1. Character faces and walking
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952342971397845012/Actor1RMMZ.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952342971599187988/Actor2RMMZ.png)
@@ -121,12 +128,12 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952343560492032010/Actor3RMVX.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952356593540927509/Actor3.png)
 
-## 11.2. Male protagonist 
-11.2.1. Description
+## 10.2. Male protagonist 
+10.2.1. Description
 
 
 
-11.2.2. Image
+10.2.2. Image
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952336465776492604/Attack.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952336465994604584/Dash.png)
@@ -138,12 +145,12 @@ In the game there are characters with affinities to different elements that are 
 
 
 
-## 11.3. Female protagonist 
-11.3.1. Description
+## 10.3. Female protagonist 
+10.3.1. Description
 
 
 
-11.3.2. Image
+10.3.2. Image
 
 ![](https://media.discordapp.net/attachments/865887682718466049/952337950933418024/Attack1.png)
 ![](https://media.discordapp.net/attachments/865887682718466049/952337951143104552/Attack2.png)
@@ -154,11 +161,11 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952337952338493520/Run.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952337952569192459/Take_Hit.png)
 
-## 11.4. Wizard 
-11.4.1. Description
+## 10.4. Wizard 
+10.4.1. Description
 
 
-11.4.2. Image
+10.4.2. Image
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952338917003239484/Attack1.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952338938218033212/Attack2.png)
@@ -169,11 +176,11 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952338939316932628/Jump.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952338939543449631/Run.png)
 
-## 11.5. Lancer
-11.5.1. Description
+## 10.5. Lancer
+10.5.1. Description
 
 
-11.5.2. Image
+10.5.2. Image
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952339864458760302/Attack1.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952339864681062470/Attack2.png)
@@ -186,11 +193,11 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952339894368366682/Spear_move.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952339894909427723/Take_hit.png)
 
-## 11.6. Archer
-11.6.1. Description
+## 10.6. Archer
+10.6.1. Description
 
 
-11.6.2. Image
+10.6.2. Image
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952341975217102848/Attack.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952341975489708072/Death.png)
@@ -200,7 +207,7 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952341976303415337/Jump.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952341976504750150/Run.png)
 
-## 11.Enemyes
+## 10.7. Enemyes
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952347776887435334/Bat_Sprite_Sheet.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952348667216560169/Attack3.png)
@@ -219,11 +226,11 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952346791850950666/sorcerer_villain.png)
 ![](https://media.discordapp.net/attachments/865887682718466049/952347531474530334/Bringer-of-Death-SpritSheet.png?width=1055&height=701)
 
-## 11.10. Items
+## 10.8. Items
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952335182218788924/1_-_Transparent_Icons.png)
 
-# 12.	Controls
+# 11.	Controls
 
 
 
@@ -232,7 +239,7 @@ ________________Keyboard
 Moviment_____Player W, A, S, D       
 Inventory______Tab                  
 
-# 13.	Level design
+# 12.	Level design
 The game has a total of twenty levels, each level represents a floor of the tower and will follow a linear order. Every five floors there will be a boss fight and the next floor will be a rest floor that will serve as a checkpoint and for upgrading the characters.
 
 ## 13.1 Level sprites
@@ -241,23 +248,23 @@ The game has a total of twenty levels, each level represents a floor of the towe
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759975788554/Solaria_Demo_Update_01_32.png)
 
-## Initial settlement
+## 13.2. Initial settlement
 
-## Floor 1
+## 13.3. Floor 1
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445107290112/Nivell_1.png)
 
-## Floor 2
+## 13.4. Floor 2
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445325410324/Nivell_2.png)
 
-## Floor 3
+## 13.5. Floor 3
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445811920936/Nivell_3.png)
 Puzzle solution
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445568667648/Nivell_3_solucio_puzzle.png)
 
-## Floor 3
+## 13.6. Floor 3
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512444893392936/Nivell_4.png)
 
