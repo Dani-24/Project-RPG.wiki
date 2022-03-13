@@ -3,7 +3,7 @@
 ## Index
 - [Introduction](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#introduction)
 - [Flow Diagram](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#flow-diagram)
-- [HUD](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#hud)
+- [GUI sketches](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#GUI-sketches)
 - [Screen layout](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#screen-layout)
 
 ## Introduction
