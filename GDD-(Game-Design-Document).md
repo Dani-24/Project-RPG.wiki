@@ -145,7 +145,6 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952356593540927509/Actor3.png)
 
 ## 10.2. Male protagonist 
-10.2.1. Description
 
 
 
@@ -162,7 +161,6 @@ In the game there are characters with affinities to different elements that are 
 
 
 ## 10.3. Female protagonist 
-10.3.1. Description
 
 
 
@@ -178,7 +176,7 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952337952569192459/Take_Hit.png)
 
 ## 10.4. Wizard 
-10.4.1. Description
+
 
 
 10.4.2. Image
@@ -193,7 +191,6 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952338939543449631/Run.png)
 
 ## 10.5. Lancer
-10.5.1. Description
 
 
 10.5.2. Image
@@ -210,7 +207,7 @@ In the game there are characters with affinities to different elements that are 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952339894909427723/Take_hit.png)
 
 ## 10.6. Archer
-10.6.1. Description
+
 
 
 10.6.2. Image
