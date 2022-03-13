@@ -1,18 +1,19 @@
-Graphic Design is My Passion
+# GUI Design Document
 
-# Index
-- [Introduction]()
-- [Flow Diagram]()
-- [HUD]()
-- [Screen layout]()
+## Index
+- [Introduction](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#introduction)
+- [Flow Diagram](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#flow-diagram)
+- [HUD](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#hud)
+- [Screen layout](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#screen-layout)
 
-# Introduction
+## Introduction
 The purpose of this document is to show the different concepts we will use for the GUI of our project through sketches and diagrams.
 
-# Flow Diagram
+## Flow Diagram
 
-# GUI sketches
-* Main menu 
+
+## GUI sketches
+### Main menu 
 
 **Continue:** if you have played before, start the game directly from the last checkpoint.
 
@@ -26,57 +27,35 @@ The purpose of this document is to show the different concepts we will use for t
 
 ![main](https://user-images.githubusercontent.com/79161102/158060119-936becff-efc6-4d04-af4c-3937f08f9d70.png)
 
-***
-
-* Configuration
+### Configuration
 ![SETTINGS](https://user-images.githubusercontent.com/79161102/158043501-a580ca1b-4707-4e99-93e2-088ec98a70ce.png)
 
 ![config](https://user-images.githubusercontent.com/79161102/158060395-673a7a27-14cf-4b62-8909-b34b72286d49.png)
 
-***
-
-* HUD in game
+### HUD in game
 ![in game](https://user-images.githubusercontent.com/79161102/158043510-ab111659-0f6f-42f0-83bf-c4597e72c32e.png)
 
-***
-* HUD while main chracter talks
+### HUD while main chracter talks
 
 ![text](https://user-images.githubusercontent.com/79161102/158062116-6f2557f9-da11-4413-a21c-27f14bf81ec4.png)
 
-* HUD while another chracter talks
+### HUD while another chracter talks
 
 ![chartext](https://user-images.githubusercontent.com/79161102/158062154-0ba1670a-a4f1-436b-821b-61ba0a556829.png)
 
-
-***
-
-* Pause menu in game
+### Pause menu in game
 ![pause](https://user-images.githubusercontent.com/79161102/158061499-33b0e5a1-b9ed-476b-af43-4e12c3af03fe.png)
 
-***
-
-* Inventory
+### Inventory
 ![inventori](https://user-images.githubusercontent.com/79161102/158043528-733283d9-2c55-4754-87a0-2334fb8d1540.png)
 
-***
-
-* Party
+### Party
 ![partu](https://user-images.githubusercontent.com/79161102/158043537-a1b04c89-c6a9-412d-89f3-f6062352f604.png)
 
-***
-
-* HUD in combat
+### HUD in combat
 ![combat](https://user-images.githubusercontent.com/79161102/158043547-79e6c8de-7007-4b8b-8915-6a28185d5832.png)
 
-***
-
-* HUD in combat, Special attack activated
+### HUD in combat, Special attack activated
 ![special](https://user-images.githubusercontent.com/79161102/158043552-01b83d55-cd90-4154-b72b-489be2f65e53.png)
 
 ![loop](https://user-images.githubusercontent.com/79161102/158061285-c2a77ead-cbf7-473a-aea1-0c61d3520939.png)
-
-***
-
-*
-GUI Design Document wiki page
-
