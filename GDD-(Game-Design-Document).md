@@ -11,7 +11,16 @@
 * [6.	Objectius](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#6objectius)
 * [7.	Gameplay Structure](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#7gameplay-structure)
 * [8.	Rules](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#8rules)
-* [8.	Rules](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#8rules)
+* [9.	Mechanics](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#9mechanics)
+* [10.	Entities](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#10entities)
+   * [10.1. Character faces and walking](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#101-character-faces-and-walking)
+   * [10.2. Male protagonist ](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#102-male-protagonist)
+   * [10.3. Female protagonist](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#103-female-protagonist)
+   * [10.4. Wizard](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#104-wizard)
+   * [10.5. Lancer](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#105-lancer)
+   * [10.6. Archer](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#106-archer)
+   * [10.7. Enemyes](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#107-enemyes)
+   * [10.8. Items](https://github.com/Dani-24/Project-RPG/wiki/GDD-%28Game-Design-Document%29/_edit#108-items)
 
 
 # 1. Game concept
