@@ -1,4 +1,4 @@
-### Technical Risks:
+# Technical Risks:
 
 ## Index
 * [Technical Goals]()
@@ -17,9 +17,9 @@
 
 ## Technical Goals
 
-# Features
+### Features
 
-# Graphics & audio
+### Graphics & audio
 
 ## Technical Risks
 
@@ -33,9 +33,9 @@
 
 ## Guides
 
-# Nomenclatures
+### Nomenclatures
 
-# Organization
+### Organization
 
 ## Branches
 
