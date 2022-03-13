@@ -3,7 +3,8 @@
 * [Characters](https://github.com/Dani-24/RPG/wiki/Art-Bible#characters)
   * [Character References](https://github.com/Dani-24/RPG/wiki/Art-Bible#characters-references)
   * [Character Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#character-sketches)
-* [Enemies](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies)
+  * [Detailed Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#characters-references)
+* [Enemies](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies#detailed-sketches)
   * [Enemies References](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies-references)
   * [Enemies Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies-sketches)
   * [Out Of Combat Enemies](https://github.com/Dani-24/RPG/wiki/Art-Bible#out-of-combat-enemies)
@@ -29,7 +30,7 @@ Welcome to the Art bible wiki page!
 
 ## Characters References
 
-References for "Balghan"
+References for "Balghan" (Tank)
 
 | Image | Name |
 | :--------: | :--------: |
@@ -38,7 +39,7 @@ References for "Balghan"
 
 *** 
 
-References for "Rayla"
+References for "Rayla" (Archer)
 
 | Image | Name |
 | :--------: | :--------: |
@@ -47,7 +48,7 @@ References for "Rayla"
 
 ***
 
-References for "Nehritz"
+References for "Nehritz" (Wizard)
 
 | Image | Name |
 | :--------: | :--------: |
@@ -56,7 +57,7 @@ References for "Nehritz"
 
 ***
 
-References for "Julian"
+References for "Julian" (Clerigo)
 
 | Image | Name |
 | :--------: | :--------: |
@@ -65,7 +66,7 @@ References for "Julian"
 
 ***
 
-References for "Valion"
+References for "Valion" (Wizard)
 
 | Image | Name |
 | :--------: | :--------: |
@@ -74,7 +75,7 @@ References for "Valion"
 
 ***
 
-References for "Dhion"
+References for "Dhion" (Lancer)
 
 | Image | Name |
 | :--------: | :--------: |
@@ -83,7 +84,7 @@ References for "Dhion"
 
 ***
 
-References for "Briar"
+References for "Briar" (Main Character)
 
 | Image | Name |
 | :--------: | :--------: |
@@ -92,7 +93,7 @@ References for "Briar"
 
 ***
 
-References for "Rhen"
+References for "Rhen" (Main Character)
 
 | Image | Name |
 | :--------: | :--------: |
@@ -211,36 +212,37 @@ This Enemy sprite sheet will represent all normal enemies out combat to simplify
 ## Concepts & References
 
 ![](https://cdn.discordapp.com/attachments/818140279147724820/952524186809667605/Sin_titulo_1.png)
-![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
-![](https://cdn.discordapp.com/attachments/865887682718466049/952354759271133214/Interior.png)
-
-## Scenery Sketches
-
-
-
-## Initial Zone design
-
-
+![](https://cdn.discordapp.com/attachments/818140279147724820/952524901200322590/Sin_titulo_2.png)
+![](https://cdn.akamai.steamstatic.com/steam/apps/113200/ss_e06e09cbd2fa66dc8d35ede3620a4865ebf2e033.1920x1080.jpg?t=1643480517)
+![](https://i.ytimg.com/vi/lWDMEzHQ8XU/maxresdefault.jpg)
+![](https://i.imgur.com/1k8oR.jpg)
+![](https://w0.peakpx.com/wallpaper/724/588/HD-wallpaper-thunder-river-artwork-art-age-of-conan-game-artwork-cave-rpg-thunder-river-dual-monitor-concept-xxl-dark-age-dual-screen-river-conan.jpg)
+![](https://img.mob-one.com/uploads/img/846/2846/the-enchanted-cave-2-1.jpg)
+![](https://www.educaciontrespuntocero.com/wp-content/uploads/2018/07/7017.jpeg)
+![](https://static3.diariosur.es/www/pre2017/multimedia/RC/201504/03/media/cortadas/ori-videojuego--660x371.JPG)
+![](https://static1-es.millenium.gg/articles/3/45/86/3/@/242827-eldenring-13-4k-orig-2-article_m-1.jpg)
 
 ## Tower & floors Design
 
 ![](https://cdn.discordapp.com/attachments/818140279147724820/952524186809667605/Sin_titulo_1.png)
-![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
-![](https://cdn.discordapp.com/attachments/865887682718466049/952354759271133214/Interior.png)
+![](https://cdn.discordapp.com/attachments/818140279147724820/952524901200322590/Sin_titulo_2.png)
+
 
 ## Environment Sprites
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759975788554/Solaria_Demo_Update_01_32.png)
-![](https://cdn.discordapp.com/attachments/818140279147724820/952524901200322590/Sin_titulo_2.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759271133214/Interior.png)
 
-## Shop Design
+## Shop References
 
-| Image | Name |
-| :--------: | :--------: |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
-
-## Boss Scene Design
+![](https://cdn.cloudflare.steamstatic.com/steam/apps/599460/ss_518e0ab991b7918e714a0c4c29602a2add5727fb.1920x1080.jpg?t=1610507200)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR21yoIOr_NXfAWRrYQ6-WmAaubOmkL80shg36eRjuYvD60XGUZOUC5AdZgtEfowjy-SFk&usqp=CAU)
+![](https://media.moddb.com/images/games/1/58/57939/307661unknown.jpg)
+![](https://cdn.cloudflare.steamstatic.com/steam/apps/70400/ss_042cae28128a491b622bb71ffb37b828c43a35cf.1920x1080.jpg?t=1447353479)
+![](https://i0.wp.com/www.madboxpc.com/reviews/DyDDragonshard_Review/Screenshots/RPG_Tienda_de_recompensas.jpg?w=1400&ssl=1)
+![](https://3.bp.blogspot.com/-O3JdWelo2vU/Wj59l_vSKPI/AAAAAAAAKKo/GVxUG9ysxb0Wuse67Pxnj0SLIGhZ_oQSgCLcBGAs/s1600/Dragon%2BDogma%2B5.jpg)
+![](https://img.craftpix.net/2018/03/Fantasy-Game-Interface3.jpg)
 
 # Used Software
 
