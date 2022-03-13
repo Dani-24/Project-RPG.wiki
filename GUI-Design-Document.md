@@ -17,41 +17,43 @@ The purpose of this document is to show the different concepts we will use for t
 
 * **Continue:** if you have played before, start the game directly from the last checkpoint.
 
-**New game**
-
-**Config**
-
-**Credits**
 
 | **Scene** | **Sketch/Diagram** | 
 | :--------: | :--------: | 
 | Main menu | ![main](https://user-images.githubusercontent.com/79161102/158032643-d37ba2c8-8422-43b9-9b54-9e2de61698e9.png) | 
 | | ![main](https://user-images.githubusercontent.com/79161102/158072276-69edd502-f477-4760-bd53-e655f8a9028e.png) |
 | **Layout** | **Description** | 
-| New game | | 
-| Config | | 
-| Credits | | 
-| X | |
+| Continue | if you have played before, start the game directly from the last checkpoint. |
+| New game | start a new game from zero. | 
+| Config | Clicking opens the Configuration menu. | 
+| Credits | shows the credits of those who worked on the project and the license. | 
+| X | Close the game |
 | **Scene** | **Sketch/Diagram** |  
 | Configuration | ![SETTINGS](https://user-images.githubusercontent.com/79161102/158043501-a580ca1b-4707-4e99-93e2-088ec98a70ce.png) | 
 |  | ![config](https://user-images.githubusercontent.com/79161102/158072283-e204ab8b-6715-4507-ac5a-14d659ab4e16.png) |
 | **Layout** | **Description** | 
-| | |
-| | |
+| Music | Controls the intensity of Music |
+| SFX | Controls the intensity of SFX |
+| Full screen | Allows switching between full screen and minimised screen  |
+| Vsync | enable or disable Vsync |
+| FPS | switch between playing at 30 or 60 FPS |
+| X | returns to the last scene |
 | **Scene** | **Sketch/Diagram** |  
-| HUD in game | ![in game](https://user-images.githubusercontent.com/79161102/158043510-ab111659-0f6f-42f0-83bf-c4597e72c32e.png) | 
+| HUD in game | ![in game](https://user-images.githubusercontent.com/79161102/158076412-33a6b0cd-86c0-43bd-b8b4-e90c7c8ec30a.png) | 
+| **Layout** | **Description** | 
+| Pause Button( ll ) | Pause the game and opens the menu pause |
+| On top | On top shows each member of the party with their amount of PS and PM |
+| Right top | Shows which floor we are on and our amount of gold and gems.  |
+| Bottom left | Shows the action controls that the player can do |
+| **Scene** | **Sketch/Diagram** |  
+| Pause Menu |![pause](https://user-images.githubusercontent.com/79161102/158061499-33b0e5a1-b9ed-476b-af43-4e12c3af03fe.png) | 
+| | ![paused](https://user-images.githubusercontent.com/79161102/158072257-851887eb-c399-4c3a-9ebb-eba9ab273bb9.png) |
 | **Layout** | **Description** | 
 | | |
 | | |
 | **Scene** | **Sketch/Diagram** |  
 | HUD while main chracter talks | ![text](https://user-images.githubusercontent.com/79161102/158062116-6f2557f9-da11-4413-a21c-27f14bf81ec4.png) | 
 | HUD while other chracter talks | ![chartext](https://user-images.githubusercontent.com/79161102/158075366-eb5fb71e-35f2-4af9-8dea-7d71c6d179f6.png) |
-| **Layout** | **Description** | 
-| | |
-| | |
-| **Scene** | **Sketch/Diagram** |  
-| Pause Menu |![pause](https://user-images.githubusercontent.com/79161102/158061499-33b0e5a1-b9ed-476b-af43-4e12c3af03fe.png) | 
-| | ![paused](https://user-images.githubusercontent.com/79161102/158072257-851887eb-c399-4c3a-9ebb-eba9ab273bb9.png) |
 | **Layout** | **Description** | 
 | | |
 | | |
