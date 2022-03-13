@@ -23,7 +23,7 @@ Throughout his ascent through the tower, the player will meet different characte
 The characters will have an important impact on the player and on the story.
 
 # 3.	Look and Feel:
-Define the artistic style of the game
+It has a retro style like in the old games and with vivid colors
 
 ![](https://cdn.discordapp.com/attachments/949257269248421900/951038302436327454/unnamed.png)
 
@@ -74,8 +74,8 @@ The luggage is kept when you die.
 *Crystals: name to be decided, this is provisional.
 
 # 8.	Rules
-When the player collides with an enemy, a combat starts.
-If all the characters of the group die, you return to the previous checkpoint and the enemies reappear.
+- When the player collides with an enemy, a combat starts.
+- If all the characters of the group die, you return to the previous checkpoint and the enemies reappear.
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952254164145172490/esquema_mapa.png)
 
@@ -102,14 +102,15 @@ In this section we will describe the characters, enemies and entities that make 
 
 In the game there are characters with affinities to different elements that are strong and weak to other elements. Below is an outline of how it looks like:
 
-## 11.1. Character faces
+## 11.1. Character faces and walking
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952342971397845012/Actor1RMMZ.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952342971599187988/Actor2RMMZ.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952342971800510464/Actor3RMMZ3.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952343560068399124/Actor1RMVX.bmp)
-![](https://cdn.discordapp.com/attachments/865887682718466049/952343560068399124/Actor1RMVX.bmp)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952343560307478608/Actor2RMVX.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952343560492032010/Actor3RMVX.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952356593540927509/Actor3.png)
 
 ## 11.2. Male protagonist 
 11.2.1. Description
@@ -215,13 +216,21 @@ In the game there are characters with affinities to different elements that are 
 
 # 12.	Controls
 
-Keyboard                    Controller
 
-Moviment     Player W, A, S, D           Left Joystick
-Inventory    Tab                         Select
+
+________________Keyboard                  
+
+Moviment_____Player W, A, S, D       
+Inventory______Tab                  
 
 # 13.	Level design
 The game has a total of twenty levels, each level represents a floor of the tower and will follow a linear order. Every five floors there will be a boss fight and the next floor will be a rest floor that will serve as a checkpoint and for upgrading the characters.
+
+## 13.1 Level sprites
+
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759271133214/Interior.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759975788554/Solaria_Demo_Update_01_32.png)
 
 ## Initial settlement
 
@@ -231,7 +240,7 @@ The game has a total of twenty levels, each level represents a floor of the towe
 
 ## Floor 3
 
-# 14.	Budget
+
 
 
 
