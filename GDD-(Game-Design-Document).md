@@ -24,7 +24,8 @@
 * [11. Controls](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#11controls)
 * [12. Level design](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#12level-design)
    * [12.1 Level sprites](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#121-level-sprites)
-   * [12.1 Level sprites](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#121-level-sprites)
+   * [12.2. Floor 1](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#122-floor-1)
+   * [12.3. Floor 2](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#122-floor-2)
 
 
 
