@@ -17,9 +17,9 @@ Exploration: exploring all the tower floors will be essential for good progress.
 # 2.	Narrative Structure (Reiss Story)
 The game will have a general narrative structure: it starts by introducing the main character (introduction), then the development and finally the denouement.
 
-The main story begins with the death of our protagonist. He is given another chance and is reincarnated in another world where there is a Tower, if he manages to overcome all the challenges of the tower and get out alive, he will be able to revive in his old world.
+The main story begins with the death of our protagonist. He is given another chance and is reincarnated in another world where there is a Tower, if he/she manages to overcome all the challenges of the tower and get out alive, he will be able to revive in his old world.
 
-Throughout his ascent through the tower, the player will meet different characters that will join him in his adventure, helping him to climb the tower.
+Throughout his ascent through the tower, the player will meet different characters that will join him in his adventure, helping him to climb the tower. But before becoming teammates, the main character shlould defeat them, because they are minibosses of the tower. That's because they tried to defeat the Villian and complete all the tower, but once you lose, you get possessed by the tower, and the only way to become normal again is that someone defeats you.
 
 The characters will have an important impact on the player and on the story.
 
