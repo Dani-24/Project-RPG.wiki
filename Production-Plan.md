@@ -18,7 +18,7 @@ In addition, there is the possibility that workers may request more than once a 
 ### Sprints
 In addition, the sprints are organized to be done every week. Assignments are distributed so that each week all members have a task assigned to them.
 
-![image](https://user-images.githubusercontent.com/70697960/157760294-fc8ef2e3-546a-492a-bcfc-336d811b2d4f.png)
+![image](https://user-images.githubusercontent.com/70697960/158067299-c4f9bcb6-96a4-4410-92e4-068ec9afd785.png)
 
 Link to the sprint [[Click Here]](https://docs.google.com/spreadsheets/d/1e4VYdB4H7BvcxqWwCw5bO5vUiGwb2HINksrseFdBk9Y/edit)
 
@@ -32,11 +32,10 @@ Link to the milestone [[Click Here]](https://docs.google.com/spreadsheets/d/1qeO
 ## Risk and Contingency list
 Our goal is to have the minimum of issues in the production of our videogame. All problems that we are going to encounter must be on the list with their consequent solution. The team is prepared to solve the problems as effectively as possible and trying to minimize the impact on the development of the game. Likewise, in the list there are the percentages and probability of occurrence of the problems we have foreseen.
 
+![image](https://user-images.githubusercontent.com/70697960/158067577-099c0c68-7f79-4a95-9be7-b692e95c36ba.png)
+
+
 Link to the Risk and Contingency list [[Click Here]](https://docs.google.com/spreadsheets/d/10lRWSgDJiuh7hTX0URmERMLwaaAIyRp-ICkX2-d4FzQ/edit#gid=1555052053)
-
-## Gantt Chart
-
-Link to the Gantt Chart [[Click Here]](https://docs.google.com/spreadsheets/d/1esmZoiRLBkYtoWgcZHFMeH0klaOiXMh5zaMYRUFqTcY/edit)
 
 ## Budget
 
