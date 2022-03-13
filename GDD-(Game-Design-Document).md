@@ -1,5 +1,5 @@
 # Index
-* [1. Game concept](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1.-Game-concept)
+* [1. Game concept](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1-game-concept)
    * [1.1. Genre](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1.1.-Genre)
    * [1.2. Players](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1.2.-Players)
    * [1.3. Game pillars](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1.3.-Game-pillars)
