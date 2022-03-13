@@ -177,7 +177,7 @@ References for "Rhen"
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952519232309067806/Attack3_2.png"> | Mushroom |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952519717082521610/Idle_51.png"> | Fire Snake |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952520349654876260/Attack3_31.png"> | Sckeletton Knight |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952520349654876260/Attack3_31.png"> | Sckeletton Knight |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952521144764891177/Bringer-of-Death_Idle_1.png"> | Death Bringer |
 
 ![enemy](https://media.discordapp.net/attachments/793873010335416325/950876405531553862/kirbo_Recortado_final.png)
 
@@ -206,9 +206,9 @@ This Enemy sprite sheet will represent all normal enemies out combat to simplify
 
 ## Concepts & References
 
-| Image | Name |
-| :--------: | :--------: |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
+![](https://cdn.discordapp.com/attachments/818140279147724820/952524186809667605/Sin_titulo_1.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759271133214/Interior.png)
 
 ## Scenery Sketches
 
@@ -227,6 +227,12 @@ This Enemy sprite sheet will represent all normal enemies out combat to simplify
 | Image | Name |
 | :--------: | :--------: |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
+
+## Environment Sprites
+
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759975788554/Solaria_Demo_Update_01_32.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
+![](https://cdn.discordapp.com/attachments/865887682718466049/952354759271133214/Interior.png)
 
 ## Shop Design
 
