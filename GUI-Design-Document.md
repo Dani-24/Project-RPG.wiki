@@ -34,14 +34,14 @@ The purpose of this document is to show the different concepts we will use for t
 | **Layout** | **Description** | 
 | Music | Controls the intensity of Music |
 | SFX | Controls the intensity of SFX |
-| Full screen | Allows switching between full screen and minimised screen  |
+| Full screen | Allows switching between full screen and minimized screen  |
 | Vsync | enable or disable Vsync |
 | FPS | switch between playing at 30 or 60 FPS |
 | X | returns to the last scene |
 | **Scene** | **Sketch/Diagram** |  
 | HUD in game | ![in game](https://user-images.githubusercontent.com/79161102/158076412-33a6b0cd-86c0-43bd-b8b4-e90c7c8ec30a.png) | 
 | **Layout** | **Description** | 
-| Pause Button( ll ) | Pause the game and opens the menu pause |
+| Pause Button( ll ) | Pause the game and opens the pause menu |
 | On top | On top shows each member of the party with their amount of PS and PM |
 | Right top | Shows which floor we are on and our amount of gold and gems.  |
 | Bottom left | Shows the action controls that the player can do |
