@@ -23,7 +23,7 @@
    * [10.8. Items](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#108-items)
 * [11. Controls](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#11controls)
 * [12. Level design](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#12level-design)
-   * [12.1 Level sprites](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#121-level-sprites)
+   * [12.1. Level sprites](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#121-level-sprites)
    * [12.2. Floor 1](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#122-floor-1)
    * [12.3. Floor 2](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#122-floor-2)
    * [12.4. Floor 3](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#122-floor-3)
@@ -258,7 +258,7 @@ Inventory______Tab
 # 12.	Level design
 The game has a total of twenty levels, each level represents a floor of the tower and will follow a linear order. Every five floors there will be a boss fight and the next floor will be a rest floor that will serve as a checkpoint and for upgrading the characters.
 
-## 12.1 Level sprites
+## 12.1. Level sprites
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759271133214/Interior.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
@@ -280,7 +280,7 @@ The game has a total of twenty levels, each level represents a floor of the towe
 Puzzle solution
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445568667648/Nivell_3_solucio_puzzle.png)
 
-## 12.5. Floor 3
+## 12.5. Floor 4
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512444893392936/Nivell_4.png)
 
