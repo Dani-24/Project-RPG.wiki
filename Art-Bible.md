@@ -57,7 +57,7 @@ References for "Julian"
 | Image | Name |
 | :--------: | :--------: |
 | <img width="450" height="394" src="https://1.bp.blogspot.com/-oFZChXVhDnY/XvptZK19eLI/AAAAAAAAEm0/xVglf3MYFSMm4p1MZqio10-ymQ1XIuE-wCK4BGAsYHg/s820/Introducci%25C3%25B3n%2Ba%2Blas%2Bclases%2Bde%2BDungeons%2B%2526%2BDragons%2B-%2BEl%2BCl%25C3%25A9rigo%2B-%2BEnano.jpg"> | Clerigo(D&D) |
-| <img width="400" height="394" src="https://static.wikia.nocookie.net/mushokutensei/images/f/f1/Talhand_Anime.png/revision/latest?cb=20210319120020"> | Talhand(Mushoku Tensei) |
+| <img width="350" height="394" src="https://static.wikia.nocookie.net/mushokutensei/images/f/f1/Talhand_Anime.png/revision/latest?cb=20210319120020"> | Talhand(Mushoku Tensei) |
 
 ***
 
