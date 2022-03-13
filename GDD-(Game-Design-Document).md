@@ -236,11 +236,19 @@ The game has a total of twenty levels, each level represents a floor of the towe
 
 ## Floor 1
 
+![](https://cdn.discordapp.com/attachments/774419181763821609/952512445107290112/Nivell_1.png)
+
 ## Floor 2
+
+![](https://cdn.discordapp.com/attachments/774419181763821609/952512445325410324/Nivell_2.png)
 
 ## Floor 3
 
+![](https://cdn.discordapp.com/attachments/774419181763821609/952512445811920936/Nivell_3.png)
+Puzzle solution
+![](https://cdn.discordapp.com/attachments/774419181763821609/952512445568667648/Nivell_3_solucio_puzzle.png)
 
+## Floor 3
 
-
+![](https://cdn.discordapp.com/attachments/774419181763821609/952512444893392936/Nivell_4.png)
 
