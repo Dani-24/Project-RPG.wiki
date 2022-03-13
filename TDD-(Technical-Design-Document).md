@@ -108,12 +108,14 @@ The code will follow a structure typical of an entity system. Starting from some
 
  - Use _**enum class**_ instead of _enum _and separate each element inside by lines and separated by commas. For example:
 
+```
 enum class EnemyStates
 {
 AWAKE,
 sleep,
 ANGRY
 };
+```
 
  - Use _**static_cast<type>(variable)**_ to change the type of a variable and _**dynamic_cast<particular class>(general class)**_ to pass from a general class to a particular one (for example, a general class would be _figure _and a particular class would be _triangle_).
 
@@ -125,6 +127,7 @@ ANGRY
 
  - Functions must be declared in an **intuitive order** in the _.h_ file and must follow the same order in the _.cpp_ file. The constructor and destructor will always come first and the _bool CleanUp()_ will always come last. For example:
 
+```
 Player();
 ~Player();
 
@@ -144,9 +147,11 @@ bool SaveState();
 bool LoadState();
 
 bool CleanUp();
+```
 
  - Variables should generally be grouped into blocks of the same type (_ints_ first, then _floats_, then _bools_), but there can be variables of different types in a group of the same theme. Also, if several variables are variants of the same concept, they must be grouped on the same line. In addition, the priority order regarding the 8 directions that the elements of the game can have (including diagonals if necessary) will be: left -> right -> up -> down -> left-up -> right-up -> left-down -> right-down. For example:
 
+```
 int_position;
 int level;
 
@@ -167,6 +172,7 @@ float defence;
 int luck;
 intvelocity;
 bool isProtected;
+```
 
  - **Initialize **the values ​​of the variables in the _**.cpp**_ file, not in the _.h_, following the same structure and order.
 
@@ -174,10 +180,12 @@ bool isProtected;
 
  - Write function code using _Allman style_. For example:
 
+```
 if (bool)
 {
 [...]
 }
+```
 
  - Use the **curly braces** even if there is only one line inside the _if()_.
 
@@ -185,12 +193,14 @@ if (bool)
 
  - Whenever several conditions are grouped together, this should be made clear using **parentheses**. Also, if the global parenthesis is very long, you have to separate the groups by lines so that they are **aligned**, using _tabs_ if necessary. For example:
 
+```
 if ( ( col1.type == PLAYER && col2.type == ENEMY ) ||
-( col1.type == PLAYER && col2.type == ITEM ) ||
-( col1.type == PLAYER && col2.type == WALL )
+     ( col1.type == PLAYER && col2.type == ITEM  ) ||
+     ( col1.type == PLAYER && col2.type == WALL  )
 {
 [...]
 }
+```
 
  - In case of using an _if()_ and _else()_, if there is a case in which some conditions cause the break of a loop, try to put it first.
 
