@@ -73,6 +73,8 @@ To play the game we need a computer with a screen, keyboard and mouse. Optionall
 
 The code will follow a structure typical of an entity system. Starting from some basic definitions and libraries, we will create some modules that will allow us to develop the video game. The main elements of this will be derived from entities. Finally, it will also be necessary to use various GUI elements.
 
+![umlImage](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/textures/image_uml.png)
+
 ## Guides
 
 ### Nomenclatures
@@ -207,6 +209,8 @@ The _**master**_ branch will be in charge of registering the versions of the gam
 The last _**bugs**_ branch will be in charge of fixing the different errors in the game that appear during development, once they are detected by _master_. When fixed, these fixes will be pushed both to the _dev_ branch, which will continue to develop the game in parallel, and to _master_, where the version of the game will be updated.
 
 Finally, from the _dev_ branch will grow other **small branches**, each one focused on a different element of the game. These will avoid problems in the case that several people modify the same piece of code in different versions within the same branch. Once the desired element is correctly implemented, these branches are incorporated back into the main _dev_ branch.
+
+![branchesImage](https://github.com/Dani-24/Project-RPG/blob/main/RPG-Code/Output/Assets/textures/image_branches.png)
 
 ## Releases
 
