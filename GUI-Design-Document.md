@@ -15,13 +15,13 @@ The purpose of this document is to show the different concepts we will use for t
 ## GUI sketches
 ### Main menu 
 
-**Continue:** if you have played before, start the game directly from the last checkpoint.
+* **Continue:** if you have played before, start the game directly from the last checkpoint.
 
-**New game**
+* **New game**
 
-**Config**
+* **Config**
 
-**Credits**
+* **Credits**
 
 ![main](https://user-images.githubusercontent.com/79161102/158032643-d37ba2c8-8422-43b9-9b54-9e2de61698e9.png)
 
@@ -46,6 +46,9 @@ The purpose of this document is to show the different concepts we will use for t
 ### Pause menu in game
 ![pause](https://user-images.githubusercontent.com/79161102/158061499-33b0e5a1-b9ed-476b-af43-4e12c3af03fe.png)
 
+![paused](https://user-images.githubusercontent.com/79161102/158070637-81631a7f-df4a-4a86-afe9-79bbf45a9e62.png)
+
+
 ### Inventory
 ![inventori](https://user-images.githubusercontent.com/79161102/158043528-733283d9-2c55-4754-87a0-2334fb8d1540.png)
 
@@ -58,4 +61,4 @@ The purpose of this document is to show the different concepts we will use for t
 ### HUD in combat, Special attack activated
 ![special](https://user-images.githubusercontent.com/79161102/158043552-01b83d55-cd90-4154-b72b-489be2f65e53.png)
 
-![loop](https://user-images.githubusercontent.com/79161102/158061285-c2a77ead-cbf7-473a-aea1-0c61d3520939.png)
+![loop](https://user-images.githubusercontent.com/79161102/158070652-c7a4e754-7b20-46c9-b5e9-34c6a25d6302.png)
