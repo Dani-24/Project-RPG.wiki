@@ -23,6 +23,9 @@
    * [10.8. Items](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#108-items)
 * [11. Controls](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#11controls)
 * [12. Level design](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#12level-design)
+   * [12.1 Level sprites](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#121-level-sprites)
+   * [12.1 Level sprites](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#121-level-sprites)
+
 
 
 # 1. Game concept
@@ -259,23 +262,23 @@ The game has a total of twenty levels, each level represents a floor of the towe
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759975788554/Solaria_Demo_Update_01_32.png)
 
-## 12.2. Initial settlement
 
-## 12.3. Floor 1
+
+## 12.2. Floor 1
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445107290112/Nivell_1.png)
 
-## 12.4. Floor 2
+## 12.3. Floor 2
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445325410324/Nivell_2.png)
 
-## 12.5. Floor 3
+## 12.4. Floor 3
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445811920936/Nivell_3.png)
 Puzzle solution
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445568667648/Nivell_3_solucio_puzzle.png)
 
-## 12.6. Floor 3
+## 12.5. Floor 3
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512444893392936/Nivell_4.png)
 
