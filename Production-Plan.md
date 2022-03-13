@@ -21,7 +21,7 @@ In addition, the sprints are organized to be done every week. Assignments are di
 ### Milestone
 Due to the distribution of the deliveries, we have 4 Milestones: Concept Discovery, Vertical Slice, Alpha and Gold.
 
-![image](https://user-images.githubusercontent.com/70697960/157760818-6f4330be-0734-4435-8661-af2c38264dd4.png)
+![image](https://user-images.githubusercontent.com/70697960/158041012-fca5c4fb-0407-4998-aa5b-969182e98e2b.png)
 
 ## Risk and Contingency list
 Our goal is to have the minimum of issues in the production of our videogame. All problems that we are going to encounter must be on the list with their consequent solution. The team is prepared to solve the problems as effectively as possible and trying to minimize the impact on the development of the game. Likewise, in the list there are the percentages and probability of occurrence of the problems we have foreseen.
@@ -31,6 +31,11 @@ Our goal is to have the minimum of issues in the production of our videogame. Al
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1esmZoiRLBkYtoWgcZHFMeH0klaOiXMh5zaMYRUFqTcY/edit)
 ## Budget
+
+We have made an estimate of the cost of the project by paying all the members of the group the same fixed amount of 1680€. However, it has been proposed to pay 6 euros per hour for the 4 months of intense work to each member depending on their workload. These payments do not include time spent in meetings.
+
+In total, the project would cost 26,352 euros including fixed payment and weekly time pay for 16 weeks (4 month).
+
 ![image](https://user-images.githubusercontent.com/70697960/157430386-850105af-5e58-4e59-a995-70675707fdbb.png)
 
 [Budget](https://docs.google.com/spreadsheets/d/1LZfj7nZg3jxECCBSGKRaghdce3Yhy-KssumizDm_Fe8/edit#gid=654222165)
