@@ -45,9 +45,7 @@ The purpose of this document is to show the different concepts we will use for t
 | | |
 | **Scene** | **Sketch/Diagram** |  
 | HUD while main chracter talks | ![text](https://user-images.githubusercontent.com/79161102/158062116-6f2557f9-da11-4413-a21c-27f14bf81ec4.png) | 
-| HUD while other chracter talks | 
-![chartext](https://user-images.githubusercontent.com/79161102/158075366-eb5fb71e-35f2-4af9-8dea-7d71c6d179f6.png)
- |
+| HUD while other chracter talks | ![chartext](https://user-images.githubusercontent.com/79161102/158075366-eb5fb71e-35f2-4af9-8dea-7d71c6d179f6.png) |
 | **Layout** | **Description** | 
 | | |
 | | |
