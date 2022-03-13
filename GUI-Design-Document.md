@@ -25,12 +25,12 @@ The purpose of this document is to show the different concepts we will use for t
 
 ![main](https://user-images.githubusercontent.com/79161102/158032643-d37ba2c8-8422-43b9-9b54-9e2de61698e9.png)
 
-![main](https://user-images.githubusercontent.com/79161102/158060119-936becff-efc6-4d04-af4c-3937f08f9d70.png)
+![main](https://user-images.githubusercontent.com/79161102/158072276-69edd502-f477-4760-bd53-e655f8a9028e.png)
 
 ### Configuration
 ![SETTINGS](https://user-images.githubusercontent.com/79161102/158043501-a580ca1b-4707-4e99-93e2-088ec98a70ce.png)
 
-![config](https://user-images.githubusercontent.com/79161102/158060395-673a7a27-14cf-4b62-8909-b34b72286d49.png)
+![config](https://user-images.githubusercontent.com/79161102/158072283-e204ab8b-6715-4507-ac5a-14d659ab4e16.png)
 
 ### HUD in game
 ![in game](https://user-images.githubusercontent.com/79161102/158043510-ab111659-0f6f-42f0-83bf-c4597e72c32e.png)
@@ -46,7 +46,7 @@ The purpose of this document is to show the different concepts we will use for t
 ### Pause menu in game
 ![pause](https://user-images.githubusercontent.com/79161102/158061499-33b0e5a1-b9ed-476b-af43-4e12c3af03fe.png)
 
-![paused](https://user-images.githubusercontent.com/79161102/158070637-81631a7f-df4a-4a86-afe9-79bbf45a9e62.png)
+![paused](https://user-images.githubusercontent.com/79161102/158072257-851887eb-c399-4c3a-9ebb-eba9ab273bb9.png)
 
 
 ### Inventory
