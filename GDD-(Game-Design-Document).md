@@ -1,3 +1,6 @@
+# Index
+* [Introduction](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1. Game concept)
+
 
 # 1. Game concept
 (Whatever the game is called), is an RPG game where we will be immersed in a fantastic adventure where the protagonist has to climb to the top of the Tower.
