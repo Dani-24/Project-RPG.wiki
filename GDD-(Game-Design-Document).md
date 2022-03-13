@@ -21,6 +21,8 @@
    * [10.6. Archer](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#106-archer)
    * [10.7. Enemyes](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#107-enemyes)
    * [10.8. Items](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#108-items)
+* [11. Controls](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#11controls)
+* [12. Level design](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#12level-design)
 
 
 # 1. Game concept
@@ -251,29 +253,29 @@ Inventory______Tab
 # 12.	Level design
 The game has a total of twenty levels, each level represents a floor of the tower and will follow a linear order. Every five floors there will be a boss fight and the next floor will be a rest floor that will serve as a checkpoint and for upgrading the characters.
 
-## 13.1 Level sprites
+## 12.1 Level sprites
 
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759271133214/Interior.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759975788554/Solaria_Demo_Update_01_32.png)
 
-## 13.2. Initial settlement
+## 12.2. Initial settlement
 
-## 13.3. Floor 1
+## 12.3. Floor 1
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445107290112/Nivell_1.png)
 
-## 13.4. Floor 2
+## 12.4. Floor 2
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445325410324/Nivell_2.png)
 
-## 13.5. Floor 3
+## 12.5. Floor 3
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445811920936/Nivell_3.png)
 Puzzle solution
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445568667648/Nivell_3_solucio_puzzle.png)
 
-## 13.6. Floor 3
+## 12.6. Floor 3
 
 ![](https://cdn.discordapp.com/attachments/774419181763821609/952512444893392936/Nivell_4.png)
 
