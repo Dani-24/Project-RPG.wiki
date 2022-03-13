@@ -63,14 +63,147 @@ To play the game we need a computer with a screen, keyboard and mouse. Optionall
 
 ## External libraries
 
+- SDL: library that, among other things, allows us to create the game window, render its elements and detect the player's inputs.
+- SDL_Image: SDL extension to be able to load and display images in the game.
+- SDL_Mixer: SDL extension to be able to load and play audios in the game.
+- SDL_TTF: SDL extendion that allows loading fonts and displaying text.
+- Pugi XML: library that allows us to implement the maps created in Tiled in the game.
+
 ## UML
+
+The code will follow a structure typical of an entity system. Starting from some basic definitions and libraries, we will create some modules that will allow us to develop the video game. The main elements of this will be derived from entities. Finally, it will also be necessary to use various GUI elements.
 
 ## Guides
 
 ### Nomenclatures
+ - The images, audios and maps that we use must follow the snake_case convention (for example: character_walking.png).
+
+ - .h and .cpp files, classes, enum or enum classes, and functions will be written using PascalCase (for example: FadeToBlack.cpp, class FadeToBlack, enum class MainState, or bool PreUpdate()).
+
+ - Element definitions and enum or enum class types will use ALL_CAPS_SNAKE_CASE (for example: #define MAX_LISTENERS 10 or AWAKE).
+
+ - Variables and pointers will be in camelCase (for example: bool isAlive = “true” or Animation* currentAnimation).
+
+ - Lastly, the structs will have Pascal_Snake_Case (for example: SDL_Texture).
 
 ### Organization
 
+ - Use English throughout the project, both for names and comments.
+
+ - Use full names in case of confusion (int position instead of int pos).
+
+ - Briefly comment on what each function does and, if not clear, what a variable means (on the line above).
+
+ - In case of using temporary variables, i will be used and, if more are needed, j, k, l, m…
+
+ - Use getters and setters to modify values ​​of items in the game.
+
+ - Leave separation with the operators. For example use a + b = 3 and not a+b=3.
+
+ - In case you have to create a template class, use <class T>.
+
+ - Booleans should, if possible, start with is or has (for example: bool isAlive or bool has_enery).
+
+ - Use enum class instead of enum and separate each element inside by lines and separated by commas. For example:
+
+enum class EnemyStates
+{
+AWAKE,
+sleep,
+ANGRY
+};
+
+ - Use static_cast<type>(variable) to change the type of a variable and dynamic_cast<particular class>(general class) to pass from a general class to a particular one (for example, a general class would be a figure and a particular class would be a triangle).
+
+ - Input variables must clearly indicate the element they represent. For example: void SetSize ( int width, int height );
+
+ - Try to add all possible #includes in .h files and not in .cpp files.
+
+ - The functions and variables of a class must be separated into two clear blocks. The first will be for functions and the second for variables. Inside these, other smaller blocks can be identified to group elements of the same theme.
+
+ - Functions must be declared in an intuitive order in the .h file and must follow the same order in the .cpp file. The constructor and destructor will always come first and the bool CleanUp() will always come last. For example:
+
+Player();
+~Player();
+
+bool Awake();
+bool Start();
+
+bool PreUpdate();
+bool Update();
+bool PostUpdate();
+
+voidSetPosition();
+void GetPosition();
+
+void OnCollision(Collider * collision1, Collider * collision2);
+
+bool SaveState();
+bool LoadState();
+
+bool CleanUp();
+
+ - Variables should generally be grouped into blocks of the same type (ints first, then floats, then bools), but there can be variables of different types in a group of the same theme. Also, if several variables are variants of the same concept, they must be grouped on the same line. In addition, the priority order regarding the 8 directions that the elements of the game can have (including diagonals if necessary) will be: left -> right -> up -> down -> left-up -> right-up -> left- down -> right-down. For example:
+
+int_position;
+int level;
+
+floatspeed;
+floatexperience;
+float-gravity;
+
+bool isAlive;
+bool hasSword;
+
+Animation animIdleLeft, animIdleRight, animIdleUp, animIdleDown;
+
+SDL_Texture * textureIdleLeft, * textureIdleRight, * textureIdleUp, * textureIdleDown;
+
+intlife;
+float damage;
+float defence;
+int luck;
+intvelocity;
+bool isProtected;
+
+ - Initialize the values ​​of the variables in the .cpp file, not in the .h, following the same structure and order.
+
+ - Use if (bool) and if (!bool) instead of if (bool == true) and if (bool == false).
+
+ - Write function code using Allman style. For example:
+
+if (bool)
+{
+[...]
+}
+
+ - Whenever convenient, switch() should be used instead of several if() or else if(), especially when working with numbers or elements of a list.
+
+ - Whenever several conditions are grouped together, this should be made clear using parentheses. Also, if the global parenthesis is very long, you have to separate the groups by lines so that they are aligned, using tabs if necessary. For example:
+
+if ( ( col1.type == PLAYER && col2.type == ENEMY ) ||
+( col1.type == PLAYER && col2.type == ITEM ) ||
+( col1.type == PLAYER && col2.type == WALL )
+{
+[...]
+}
+
+ - In case of using an if() and else(), if there is a case in which some conditions cause the break of a loop, try to put it first.
+
+ - Use ++i in iterations to be more optimal, but variable++ in other code increments.
+
+ - Separate functions with an empty line, as well as leaving a line before and after public: or private: and their respective methods. Take into account the commented lines as well.
+
+ - Lastly, it's important not to delete code without thinking. You can always leave the code commented in case it is useful in the future. To comment out the code, two sidebars // will be used on each line, even if it is an entire block. We won't use /* and */ as this can be tricky to manage when we want to comment a block with another smaller block commented inside. In order not to comment all the lines of a block one by one, it is recommended to create a shortcut to automatically comment out an entire selection in this way.
+
 ## Branches
+
+We will use a 3 main branch system in this project. The first _**dev**_ will handle the development of the game. Its purpose will be to add elements in each version until we have all the content we want implemented in the game. From time to time, once different objectives are met, the version of the project will be added to _master_.
+
+The _**master**_ branch will be in charge of registering the versions of the game that are more or less stable, that meet a series of requirements. These versions will be the ones we use in the releases.
+
+The last _**bugs**_ branch will be in charge of fixing the different errors in the game that appear during development, once they are detected by _master_. When fixed, these fixes will be pushed both to the _dev_ branch, which will continue to develop the game in parallel, and to _master_, where the version of the game will be updated.
+
+Finally, from the _dev_ branch will grow other **small branches**, each one focused on a different element of the game. These will avoid problems in the case that several people modify the same piece of code in different versions within the same branch. Once the desired element is correctly implemented, these branches are incorporated back into the main _dev_ branch.
 
 ## Releases
