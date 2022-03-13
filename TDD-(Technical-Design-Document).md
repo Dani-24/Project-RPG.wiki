@@ -63,11 +63,11 @@ To play the game we need a computer with a screen, keyboard and mouse. Optionall
 
 ## External libraries
 
-- SDL: library that, among other things, allows us to create the game window, render its elements and detect the player's inputs.
-- SDL_Image: SDL extension to be able to load and display images in the game.
-- SDL_Mixer: SDL extension to be able to load and play audios in the game.
-- SDL_TTF: SDL extendion that allows loading fonts and displaying text.
-- Pugi XML: library that allows us to implement the maps created in Tiled in the game.
+- **SDL:** library that, among other things, allows us to create the game window, render its elements and detect the player's inputs.
+- **SDL_Image:** SDL extension to be able to load and display images in the game.
+- **SDL_Mixer:** SDL extension to be able to load and play audios in the game.
+- **SDL_TTF:** SDL extendion that allows loading fonts and displaying text.
+- **Pugi XML:** library that allows us to implement the maps created in Tiled in the game.
 
 ## UML
 
@@ -76,35 +76,35 @@ The code will follow a structure typical of an entity system. Starting from some
 ## Guides
 
 ### Nomenclatures
- - The images, audios and maps that we use must follow the snake_case convention (for example: character_walking.png).
+ - The **images**, **audios **and **maps **that we use must follow the _snake_case _convention (for example: _**character_walking.png**_).
 
- - .h and .cpp files, classes, enum or enum classes, and functions will be written using PascalCase (for example: FadeToBlack.cpp, class FadeToBlack, enum class MainState, or bool PreUpdate()).
+ - _**.h**_ and _**.cpp**_ files, **classes**, **enum **or **enum classes**, and **functions **will be written using _PascalCase _(for example: _**FadeToBlack**.cpp_, _class **FadeToBlack**_, _enum class **MainState**_, or _bool **PreUpdate()**_).
 
- - Element definitions and enum or enum class types will use ALL_CAPS_SNAKE_CASE (for example: #define MAX_LISTENERS 10 or AWAKE).
+ - Element **definitions **and **enum **or **enum class** types will use _ALL_CAPS_SNAKE_CASE_ (for example: _#define **MAX_LISTENERS** 10_ or **_AWAKE_**).
 
- - Variables and pointers will be in camelCase (for example: bool isAlive = “true” or Animation* currentAnimation).
+ - **Variables **and **pointers **will be in _camelCase _(for example: _bool **isAlive** = “true”_ or _Animation* **currentAnimation**_).
 
- - Lastly, the structs will have Pascal_Snake_Case (for example: SDL_Texture).
+ - Lastly, the **structs **will have _Pascal_Snake_Case_ (for example: _**SDL_Texture**_).
 
 ### Organization
 
- - Use English throughout the project, both for names and comments.
+ - Use **English **throughout the project, both for names and comments.
 
- - Use full names in case of confusion (int position instead of int pos).
+ - Use **full names** in case of confusion (_int position_ instead of _int pos_).
 
- - Briefly comment on what each function does and, if not clear, what a variable means (on the line above).
+ - Briefly **comment **on what each function does and, if not clear, what a variable means (on the line above).
 
- - In case of using temporary variables, i will be used and, if more are needed, j, k, l, m…
+ - In case of using temporary variables, _**i**_ will be used and, if more are needed, _**j**_, _**k**_, _**l**_, _**m…**_
 
- - Use getters and setters to modify values ​​of items in the game.
+ - Use **getters **and **setters **to modify values ​​of items in the game.
 
- - Leave separation with the operators. For example use a + b = 3 and not a+b=3.
+ - Leave **separation **with the operators. For example use _**a + b = 3**_ and not _a+b=3_.
 
- - In case you have to create a template class, use <class T>.
+ - In case you have to create a **template class**, use _**<class T>**_.
 
- - Booleans should, if possible, start with is or has (for example: bool isAlive or bool has_enery).
+ - Booleans should, if possible, start with _is_ or _has _(for example: _bool **isAlive**_ or _bool **has_enery**_).
 
- - Use enum class instead of enum and separate each element inside by lines and separated by commas. For example:
+ - Use _**enum class**_ instead of _enum _and separate each element inside by lines and separated by commas. For example:
 
 enum class EnemyStates
 {
@@ -113,15 +113,15 @@ sleep,
 ANGRY
 };
 
- - Use static_cast<type>(variable) to change the type of a variable and dynamic_cast<particular class>(general class) to pass from a general class to a particular one (for example, a general class would be a figure and a particular class would be a triangle).
+ - Use _**static_cast<type>(variable)**_ to change the type of a variable and _**dynamic_cast<particular class>(general class)**_ to pass from a general class to a particular one (for example, a general class would be _figure _and a particular class would be _triangle_).
 
- - Input variables must clearly indicate the element they represent. For example: void SetSize ( int width, int height );
+ - Input variables must clearly indicate the element they represent. For example: void SetSize ( int **width**, int **height **);
 
- - Try to add all possible #includes in .h files and not in .cpp files.
+ - Try to add all possible _**#includes**_ in _**.h**_ files and not in _.cpp_ files.
 
- - The functions and variables of a class must be separated into two clear blocks. The first will be for functions and the second for variables. Inside these, other smaller blocks can be identified to group elements of the same theme.
+ - The functions and variables of a class must be separated into **two clear blocks**. The first will be for **functions **and the second for **variables**. Inside these, other smaller blocks can be identified to group elements of the same theme.
 
- - Functions must be declared in an intuitive order in the .h file and must follow the same order in the .cpp file. The constructor and destructor will always come first and the bool CleanUp() will always come last. For example:
+ - Functions must be declared in an **intuitive order** in the _.h_ file and must follow the same order in the _.cpp_ file. The constructor and destructor will always come first and the _bool CleanUp()_ will always come last. For example:
 
 Player();
 ~Player();
@@ -143,7 +143,7 @@ bool LoadState();
 
 bool CleanUp();
 
- - Variables should generally be grouped into blocks of the same type (ints first, then floats, then bools), but there can be variables of different types in a group of the same theme. Also, if several variables are variants of the same concept, they must be grouped on the same line. In addition, the priority order regarding the 8 directions that the elements of the game can have (including diagonals if necessary) will be: left -> right -> up -> down -> left-up -> right-up -> left- down -> right-down. For example:
+ - Variables should generally be grouped into blocks of the same type (_ints_ first, then _floats_, then _bools_), but there can be variables of different types in a group of the same theme. Also, if several variables are variants of the same concept, they must be grouped on the same line. In addition, the priority order regarding the 8 directions that the elements of the game can have (including diagonals if necessary) will be: left -> right -> up -> down -> left-up -> right-up -> left-down -> right-down. For example:
 
 int_position;
 int level;
@@ -166,20 +166,22 @@ int luck;
 intvelocity;
 bool isProtected;
 
- - Initialize the values ​​of the variables in the .cpp file, not in the .h, following the same structure and order.
+ - **Initialize **the values ​​of the variables in the _**.cpp**_ file, not in the _.h_, following the same structure and order.
 
- - Use if (bool) and if (!bool) instead of if (bool == true) and if (bool == false).
+ - Use _**if (bool)**_ and _**if (!bool)**_ instead of if _(bool == true)_ and _if (bool == false)_.
 
- - Write function code using Allman style. For example:
+ - Write function code using _Allman style_. For example:
 
 if (bool)
 {
 [...]
 }
 
- - Whenever convenient, switch() should be used instead of several if() or else if(), especially when working with numbers or elements of a list.
+ - Use the **curly braces** even if there is only one line inside the _if()_.
 
- - Whenever several conditions are grouped together, this should be made clear using parentheses. Also, if the global parenthesis is very long, you have to separate the groups by lines so that they are aligned, using tabs if necessary. For example:
+ - Whenever convenient, _**switch()**_ should be used instead of several _if()_ or _else if()_, especially when working with numbers or elements of a list.
+
+ - Whenever several conditions are grouped together, this should be made clear using **parentheses**. Also, if the global parenthesis is very long, you have to separate the groups by lines so that they are **aligned**, using _tabs_ if necessary. For example:
 
 if ( ( col1.type == PLAYER && col2.type == ENEMY ) ||
 ( col1.type == PLAYER && col2.type == ITEM ) ||
@@ -188,13 +190,13 @@ if ( ( col1.type == PLAYER && col2.type == ENEMY ) ||
 [...]
 }
 
- - In case of using an if() and else(), if there is a case in which some conditions cause the break of a loop, try to put it first.
+ - In case of using an _if()_ and _else()_, if there is a case in which some conditions cause the break of a loop, try to put it first.
 
- - Use ++i in iterations to be more optimal, but variable++ in other code increments.
+ - Use **++i** in iterations to be more optimal, but **variable++** in other code increments.
 
- - Separate functions with an empty line, as well as leaving a line before and after public: or private: and their respective methods. Take into account the commented lines as well.
+ - **Separate functions** with an empty line, as well as leaving a line before and after **public:** or **private:** and their respective methods. Take into account the commented lines as well.
 
- - Lastly, it's important not to delete code without thinking. You can always leave the code commented in case it is useful in the future. To comment out the code, two sidebars // will be used on each line, even if it is an entire block. We won't use /* and */ as this can be tricky to manage when we want to comment a block with another smaller block commented inside. In order not to comment all the lines of a block one by one, it is recommended to create a shortcut to automatically comment out an entire selection in this way.
+ - Lastly, it's important **not to delete** code without thinking. You can always leave the code commented in case it is useful in the future. To comment out the code, two sidebars _**//**_ will be used on each line, even if it is an entire block. We won't use _/*_ and _*/_ as this can be tricky to manage when we want to comment a block with another smaller block commented inside. In order not to comment all the lines of a block one by one, it is recommended to create a shortcut to automatically comment out an entire selection in this way.
 
 ## Branches
 
@@ -208,4 +210,8 @@ Finally, from the _dev_ branch will grow other **small branches**, each one focu
 
 ## Releases
 
-To create a release, create a folder called **“SuspiciousTeam_GameName_vX.X”**, where _X.X_ means the version of the game. In that folder you have to add the _**readme.md**_, the _**license**_ and a copy of the _**output**_ folder (renamed to the name of the game) of the project. Finally, within that _output_ copy, you have to add, along with the rest of the files, _**GameName.exe**_. We will obtain this executable in the Build->Release folder once we run the game in _Release mode_ from Visual Studio, having configured the linking of libraries correctly. Once the folder is ready, it is compressed in _.zip_ and added to the Github releases, putting as title _**Name of the RPG vX.X**_ and giving a brief description of this new version and its improvements. The release tag will correspond to the uploaded version.
+To create a release, create a folder called **“SuspiciousTeam_GameName_vX.X”**, where _X.X_ means the version of the game. In that folder you have to add the _**readme.md**_, the _**license**_ and a copy of the _**output**_ folder (renamed to the name of the game) of the project. 
+
+Finally, within that _output_ copy, you have to add, along with the rest of the files, _**GameName.exe**_. We will obtain this executable in the Build->Release folder once we run the game in _Release mode_ from Visual Studio, having configured the linking of libraries correctly. 
+
+Once the folder is ready, it is compressed in _.zip_ and added to the Github releases, putting as title _**Name of the RPG vX.X**_ and giving a brief description of this new version and its improvements. The release tag will correspond to the uploaded version.
