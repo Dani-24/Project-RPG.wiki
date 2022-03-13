@@ -1,8 +1,9 @@
 # Welcome to the Project RPG wiki!
 
-Hola! soy Vince con Slap-Chop, y esto te VA a, faascinar!
+We are Suspicious Team, and this is our Project RPG wiki home page.
+Project RPG is an incoming turn-based game where you will fight with your party against enemies to climb the misterious tower and discover the secrets that it hides in their world.
 
-<img width="500" height="300" src="https://pbs.twimg.com/media/B4sLHQ6IUAEFAU-?format=jpg&name=360x360">
+<img width="800" height="500" src="https://user-images.githubusercontent.com/79161140/158061385-cf56f165-c578-4560-bfb6-fd08d82c4775.png">
 
 # Index
 * [Team Members](https://github.com/Dani-24/RPG/wiki#suspicious-team-members)
