@@ -86,8 +86,12 @@ The purpose of this document is to show the different concepts we will use for t
 | :--------: | :--------: | 
 | Party | ![inventori](https://user-images.githubusercontent.com/79161102/158075256-b54f7f6e-dcdd-4d77-855c-11efdc0ac58b.png) | 
 | **Layout** | **Description** | 
-|  |  |
-| | |
+|  ![image](https://user-images.githubusercontent.com/70697960/158083788-1cc709c9-c426-429b-8cdf-fae829877d59.png) | The white square indicates the selected character |
+| HP | Health points|
+| MP | Mana point |
+| EXP | Experience you have to take it to the next level |
+| Stats | Will show character's stats |
+| History | Will show character's history |
 
 | **Scene** | **Sketch/Diagram** |  
 | :--------: | :--------: | 
