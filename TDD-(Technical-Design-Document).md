@@ -76,29 +76,29 @@ The code will follow a structure typical of an entity system. Starting from some
 ## Guides
 
 ### Nomenclatures
- - The **images**, **audios **and **maps **that we use must follow the _snake_case _convention (for example: _**character_walking.png**_).
+ - The **images**, **audios** and **maps** that we use must follow the _snake_case _convention (for example: _**character_walking.png**_).
 
- - _**.h**_ and _**.cpp**_ files, **classes**, **enum **or **enum classes**, and **functions **will be written using _PascalCase _(for example: _**FadeToBlack**.cpp_, _class **FadeToBlack**_, _enum class **MainState**_, or _bool **PreUpdate()**_).
+ - _**.h**_ and _**.cpp**_ files, **classes**, **enum **or** enum classes**, and **functions** will be written using _PascalCase _(for example: _**FadeToBlack**.cpp_, _class **FadeToBlack**_, _enum class **MainState**_, or _bool **PreUpdate()**_).
 
- - Element **definitions **and **enum **or **enum class** types will use _ALL_CAPS_SNAKE_CASE_ (for example: _#define **MAX_LISTENERS** 10_ or **_AWAKE_**).
+ - Element **definitions** and **enum** or **enum class** types will use _ALL_CAPS_SNAKE_CASE_ (for example: _#define **MAX_LISTENERS** 10_ or **_AWAKE_**).
 
- - **Variables **and **pointers **will be in _camelCase _(for example: _bool **isAlive** = “true”_ or _Animation* **currentAnimation**_).
+ - **Variables** and **pointers** will be in _camelCase _(for example: _bool **isAlive** = “true”_ or _Animation* **currentAnimation**_).
 
- - Lastly, the **structs **will have _Pascal_Snake_Case_ (for example: _**SDL_Texture**_).
+ - Lastly, the **structs** will have _Pascal_Snake_Case_ (for example: _**SDL_Texture**_).
 
 ### Organization
 
- - Use **English **throughout the project, both for names and comments.
+ - Use **English** throughout the project, both for names and comments.
 
  - Use **full names** in case of confusion (_int position_ instead of _int pos_).
 
- - Briefly **comment **on what each function does and, if not clear, what a variable means (on the line above).
+ - Briefly **comment** on what each function does and, if not clear, what a variable means (on the line above).
 
  - In case of using temporary variables, _**i**_ will be used and, if more are needed, _**j**_, _**k**_, _**l**_, _**m…**_
 
- - Use **getters **and **setters **to modify values ​​of items in the game.
+ - Use **getters** and **setters** to modify values ​​of items in the game.
 
- - Leave **separation **with the operators. For example use _**a + b = 3**_ and not _a+b=3_.
+ - Leave **separation** with the operators. For example use _**a + b = 3**_ and not _a+b=3_.
 
  - In case you have to create a **template class**, use _**<class T>**_.
 
@@ -115,11 +115,11 @@ ANGRY
 
  - Use _**static_cast<type>(variable)**_ to change the type of a variable and _**dynamic_cast<particular class>(general class)**_ to pass from a general class to a particular one (for example, a general class would be _figure _and a particular class would be _triangle_).
 
- - Input variables must clearly indicate the element they represent. For example: void SetSize ( int **width**, int **height **);
+ - Input variables must clearly indicate the element they represent. For example: void SetSize ( int **width**, int **height**);
 
  - Try to add all possible _**#includes**_ in _**.h**_ files and not in _.cpp_ files.
 
- - The functions and variables of a class must be separated into **two clear blocks**. The first will be for **functions **and the second for **variables**. Inside these, other smaller blocks can be identified to group elements of the same theme.
+ - The functions and variables of a class must be separated into **two clear blocks**. The first will be for **functions** and the second for **variables**. Inside these, other smaller blocks can be identified to group elements of the same theme.
 
  - Functions must be declared in an **intuitive order** in the _.h_ file and must follow the same order in the _.cpp_ file. The constructor and destructor will always come first and the _bool CleanUp()_ will always come last. For example:
 
