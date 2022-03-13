@@ -12,6 +12,7 @@ Progression: the player improves as the game progresses: level progression, stat
 Customization: each player can have his own style as they are able to build as they want choosing their equipment, abilities and stats...
 
 Combat: the combat will be a main part of the game.
+
 Exploration: exploring all the tower floors will be essential for good progress.
 # 2.	Narrative Structure (Reiss Story)
 The game will have a general narrative structure: it starts by introducing the main character (introduction), then the development and finally the denouement.
