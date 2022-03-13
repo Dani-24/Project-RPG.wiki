@@ -75,6 +75,7 @@ The purpose of this document is to show the different concepts we will use for t
 | **Scene** | **Sketch/Diagram** |  
 | :--------: | :--------: | 
 | Inventory | ![inventory](https://user-images.githubusercontent.com/79161102/158084060-023bd70a-7131-4379-b2ac-55157a3ec61f.png) | 
+|  | ![inventoryd](https://user-images.githubusercontent.com/79161102/158084673-941edc74-c2f2-4abc-8411-4bc8933a126f.png) |
 | **Layout** | **Description** | 
 | At the Left | Displays the status information of the equipment. |
 | Heal item list | There will be a list of life items with the quantity available. |
@@ -85,8 +86,9 @@ The purpose of this document is to show the different concepts we will use for t
 | **Scene** | **Sketch/Diagram** |  
 | :--------: | :--------: | 
 | Party | ![inventori](https://user-images.githubusercontent.com/79161102/158075256-b54f7f6e-dcdd-4d77-855c-11efdc0ac58b.png) | 
+| | ![partyd](https://user-images.githubusercontent.com/79161102/158084857-ad68ef8e-d781-4a21-89f3-acb0a7dcf10a.png) |
 | **Layout** | **Description** | 
-|  ![image](https://user-images.githubusercontent.com/70697960/158083788-1cc709c9-c426-429b-8cdf-fae829877d59.png) | The white square indicates the selected character |
+| ![image](https://user-images.githubusercontent.com/70697960/158083788-1cc709c9-c426-429b-8cdf-fae829877d59.png) | The white square indicates the selected character |
 | HP | Health points|
 | MP | Mana point |
 | EXP | Experience you have to take it to the next level |
