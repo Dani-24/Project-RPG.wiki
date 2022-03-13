@@ -7,8 +7,10 @@
 * [Risk and Contingency list](https://github.com/Dani-24/RPG/wiki/Production-Plan#Risk-and-Contingency-list)
 * [Gantt Chart](https://github.com/Dani-24/RPG/wiki/Production-Plan#Gantt-Chart)
 * [Budget](https://github.com/Dani-24/RPG/wiki/Production-Plan#Budget)
+
 ## Calendar
 Team members will have weekly objectives that will be monitored with programs such as Trello or Hacknplan to see the progression of each worker as well as each part of the game. 
+
 ### Meetings
 The progress made and the problems encountered will be reported every 4 days. The meetings are scheduled as much as possible on Saturdays, at the same time as the employees should have accomplished their weekly objective, and on Tuesdays in order to be able to present or ask specific questions about a development part of the project.
 In addition, there is the possibility that workers may request more than once a week an extra meeting to show problems or ask questions. The meetings are mainly done on Discord for better proximity.
