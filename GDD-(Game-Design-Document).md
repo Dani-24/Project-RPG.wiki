@@ -1,5 +1,5 @@
 # Index
-* [Introduction](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1. Game concept)
+* [1. Game concept](https://github.com/Dani-24/Project-RPG/wiki/GDD-(Game-Design-Document)#1.-Game-concept)
 
 
 # 1. Game concept
