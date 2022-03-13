@@ -45,7 +45,8 @@ The purpose of this document is to show the different concepts we will use for t
 * HUD in combat, Special attack activated
 ![special](https://user-images.githubusercontent.com/79161102/158043552-01b83d55-cd90-4154-b72b-489be2f65e53.png)
 
-![menu diagrama](https://user-images.githubusercontent.com/79161102/158043984-eb92403f-2c20-4918-abd6-967835a5205d.png)
+![diagramacombate](https://user-images.githubusercontent.com/79161102/158044015-e4a49fc0-3753-4d54-87e8-688afb89e99c.png)
+
 
 *
 GUI Design Document wiki page
