@@ -18,16 +18,20 @@ In addition, the sprints are organized to be done every week. Assignments are di
 
 ![image](https://user-images.githubusercontent.com/70697960/157760294-fc8ef2e3-546a-492a-bcfc-336d811b2d4f.png)
 
+[sprint](https://docs.google.com/spreadsheets/d/1e4VYdB4H7BvcxqWwCw5bO5vUiGwb2HINksrseFdBk9Y/edit)
 ### Milestone
 Due to the distribution of the deliveries, we have 4 Milestones: Concept Discovery, Vertical Slice, Alpha and Gold.
 
 ![image](https://user-images.githubusercontent.com/70697960/158041012-fca5c4fb-0407-4998-aa5b-969182e98e2b.png)
 
+[Milestone](https://docs.google.com/spreadsheets/d/1qeOBlB0Dw5iKKsAwAAeD3iCrAGbr8pTJcOr7YHGpcbM/edit)
 ## Risk and Contingency list
 Our goal is to have the minimum of issues in the production of our videogame. All problems that we are going to encounter must be on the list with their consequent solution. The team is prepared to solve the problems as effectively as possible and trying to minimize the impact on the development of the game. Likewise, in the list there are the percentages and probability of occurrence of the problems we have foreseen.
 
 [Risk and Contingency list](https://docs.google.com/spreadsheets/d/10lRWSgDJiuh7hTX0URmERMLwaaAIyRp-ICkX2-d4FzQ/edit#gid=1555052053)
 ## Gantt Chart
+
+
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1esmZoiRLBkYtoWgcZHFMeH0klaOiXMh5zaMYRUFqTcY/edit)
 ## Budget
