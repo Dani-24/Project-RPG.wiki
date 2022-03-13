@@ -268,23 +268,25 @@ The game has a total of twenty levels, each level represents a floor of the towe
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759485030460/Minecart_01_32.png)
 ![](https://cdn.discordapp.com/attachments/865887682718466049/952354759975788554/Solaria_Demo_Update_01_32.png)
 
+## 12.2. Levels
+Some level designs
 
+#### Summary
+| Image | Description |
+| :--------: | :---------: |
+| ![image](https://cdn.discordapp.com/attachments/949257269248421900/952690007875932180/unknown.png) | Start of the level |
+| ![Captura2](https://user-images.githubusercontent.com/79161120/158081448-065bc592-341f-484d-8cd5-4129f8035645.PNG) | Goal of the level |
+| ![Captura2](https://cdn.discordapp.com/attachments/949257269248421900/952691168456638484/unknown.png) | An enemy |
+| ![Captura2](https://cdn.discordapp.com/attachments/949257269248421900/952691510825074758/unknown.png) | A key needed to open the door to the next level |
+| ![Captura2](https://cdn.discordapp.com/attachments/949257269248421900/952691861779267624/unknown.png) | A shop |
+| ![Captura2](https://cdn.discordapp.com/attachments/949257269248421900/952694707367075911/unknown.png) | A boss |
 
-## 12.2. Floor 1
-
-![](https://cdn.discordapp.com/attachments/774419181763821609/952512445107290112/Nivell_1.png)
-
-## 12.3. Floor 2
-
-![](https://cdn.discordapp.com/attachments/774419181763821609/952512445325410324/Nivell_2.png)
-
-## 12.4. Floor 3
-
-![](https://cdn.discordapp.com/attachments/774419181763821609/952512445811920936/Nivell_3.png)
-Puzzle solution
-![](https://cdn.discordapp.com/attachments/774419181763821609/952512445568667648/Nivell_3_solucio_puzzle.png)
-
-## 12.5. Floor 4
-
-![](https://cdn.discordapp.com/attachments/774419181763821609/952512444893392936/Nivell_4.png)
-
+### Levels
+| Level | Image |
+| :--------: | :---------: |
+| Floor 1 | ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445107290112/Nivell_1.png) |
+| Floor 2 | ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445325410324/Nivell_2.png) |
+| Floor 3 | ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445811920936/Nivell_3.png) |
+| Floor 3 solution | ![](https://cdn.discordapp.com/attachments/774419181763821609/952512445568667648/Nivell_3_solucio_puzzle.png) |
+|  | For this level, the player have to press the tiles of the last room in the correct order (the order in which you find the colored slimes in the first 4 rooms) for open the door to the next level. |
+| Floor 4 | ![](https://cdn.discordapp.com/attachments/774419181763821609/952512444893392936/Nivell_4.png) |
