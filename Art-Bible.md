@@ -50,12 +50,16 @@ References for "Nehritz"
 | <img width="400" height="394" src="https://www.impactgame.es/WebRoot/StoreES/Shops/63945077/601A/FD45/5917/CC9A/8192/0A0C/6D10/FEE8/x_mafc04291_ml.jpg"> | Konosuba(Megumin) |
 | <img width="700" height="394" src="https://okdiario.com/guiltybit/wp-content/uploads/2020/10/Genshin-Impact-Build-Mona.jpg"> | Genshin Impact(Mona) |
 
+***
+
 References for "Julian"
 
 | Image | Name |
 | :--------: | :--------: |
 | <img width="450" height="394" src="https://1.bp.blogspot.com/-oFZChXVhDnY/XvptZK19eLI/AAAAAAAAEm0/xVglf3MYFSMm4p1MZqio10-ymQ1XIuE-wCK4BGAsYHg/s820/Introducci%25C3%25B3n%2Ba%2Blas%2Bclases%2Bde%2BDungeons%2B%2526%2BDragons%2B-%2BEl%2BCl%25C3%25A9rigo%2B-%2BEnano.jpg"> | Clerigo(D&D) |
-| <img width="700" height="394" src="https://okdiario.com/guiltybit/wp-content/uploads/2020/10/Genshin-Impact-Build-Mona.jpg"> | Genshin Impact(Mona) |
+| <img width="700" height="394" src="https://static.wikia.nocookie.net/mushokutensei/images/f/f1/Talhand_Anime.png/revision/latest?cb=20210319120020"> | Talhand(Mushoku Tensei) |
+
+***
 
 References for "Valion"
 
@@ -64,6 +68,8 @@ References for "Valion"
 | <img width="400" height="394" src="https://panoramacultural.com.co/images/stories/merlinelmago-2013pp.jpg"> | Merlín(Rey Arturo) |
 | <img width="700" height="394" src="https://static.wikia.nocookie.net/eldragonverde/images/4/47/Gandalf.png/revision/latest/scale-to-width-down/250?cb=20121217202035&path-prefix=es"> | Gandalf(Lord of the Rings) |
 
+***
+
 References for "Dhion"
 
 | Image | Name |
@@ -71,12 +77,16 @@ References for "Dhion"
 | <img width="200" height="394" src="https://static.wikia.nocookie.net/gen-impact/images/b/b4/Carta_de_personaje_Shenhe.png/revision/latest?cb=20211122100235&path-prefix=es"> | Shenhe(Genshin Impact) |
 | <img width="700" height="394" src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nidalee_0.jpg"> | Nidalee(League of Legends) |
 
+***
+
 References for "Briar"
 
 | Image | Name |
 | :--------: | :--------: |
 | <img width="350" height="400" src="https://i.pinimg.com/originals/54/91/9d/54919d90ad9a0c20c323d544c6b5952c.jpg"> | Aelin Galathynius(Trono de Cristal) |
 | <img width="550" height="450" src="https://static.wikia.nocookie.net/acourtofthornsandroses/images/9/91/Valkyries.jpg/revision/latest?cb=20210723045848"> | Valkirias(Acotar) |
+
+***
 
 References for "Rhen"
 
@@ -116,11 +126,15 @@ References for "Rhen"
 | :--------: | :--------: |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951808600878227516/Idlewizard.png"> | Wizard |
 
+***
+
 "Rayla"
 
 | Image | Name |
 | :--------: | :--------: |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951810318219223040/Preview2.png"> | Archer |
+
+***
 
 "Dhion"
 
@@ -128,11 +142,15 @@ References for "Rhen"
 | :--------: | :--------: |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951817705277775872/Idle_lanza.png"> | Lancer |
 
+***
+
 "Briar"
 
 | Image | Name |
 | :--------: | :--------: |
 |<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951819087229624350/Idle_prota_chica.png"> | Girl Player |
+
+***
 
 "Rhen"
 
@@ -144,6 +162,10 @@ References for "Rhen"
 # Enemies
 
 ## Enemies References
+
+| Image | Name |
+| :--------: | :--------: |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
 
 ## Enemies Sketches
 
