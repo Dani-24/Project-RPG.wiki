@@ -99,8 +99,12 @@ The purpose of this document is to show the different concepts we will use for t
 | HUD in combat, Special attack activated | ![special](https://user-images.githubusercontent.com/79161102/158043552-01b83d55-cd90-4154-b72b-489be2f65e53.png) |
 | | ![loop](https://user-images.githubusercontent.com/79161102/158070652-c7a4e754-7b20-46c9-b5e9-34c6a25d6302.png) |
 | **Layout** | **Description** | 
-| | |
-| | |
+|  ![image](https://user-images.githubusercontent.com/70697960/158084096-26bcd86b-1cf5-484d-a77f-d8ea1ba5d6e8.png) | The white square indicates the selected character |
+| Top part | Status of each party member  |
+| The right side of the stats  | current and next turn |
+| Action's box | Choices for the player |
+| Red bar | Enemy's health |
+| Especial | Only comes out in certain situations |
 
 
 # References
