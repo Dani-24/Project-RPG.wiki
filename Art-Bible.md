@@ -57,7 +57,7 @@ References for "Julian"
 | Image | Name |
 | :--------: | :--------: |
 | <img width="450" height="394" src="https://1.bp.blogspot.com/-oFZChXVhDnY/XvptZK19eLI/AAAAAAAAEm0/xVglf3MYFSMm4p1MZqio10-ymQ1XIuE-wCK4BGAsYHg/s820/Introducci%25C3%25B3n%2Ba%2Blas%2Bclases%2Bde%2BDungeons%2B%2526%2BDragons%2B-%2BEl%2BCl%25C3%25A9rigo%2B-%2BEnano.jpg"> | Clerigo(D&D) |
-| <img width="700" height="394" src="https://static.wikia.nocookie.net/mushokutensei/images/f/f1/Talhand_Anime.png/revision/latest?cb=20210319120020"> | Talhand(Mushoku Tensei) |
+| <img width="400" height="394" src="https://static.wikia.nocookie.net/mushokutensei/images/f/f1/Talhand_Anime.png/revision/latest?cb=20210319120020"> | Talhand(Mushoku Tensei) |
 
 ***
 
@@ -84,7 +84,7 @@ References for "Briar"
 | Image | Name |
 | :--------: | :--------: |
 | <img width="350" height="400" src="https://i.pinimg.com/originals/54/91/9d/54919d90ad9a0c20c323d544c6b5952c.jpg"> | Aelin Galathynius(Trono de Cristal) |
-| <img width="550" height="450" src="https://static.wikia.nocookie.net/acourtofthornsandroses/images/9/91/Valkyries.jpg/revision/latest?cb=20210723045848"> | Valkirias(Acotar) |
+| <img width="550" height="500" src="https://static.wikia.nocookie.net/acourtofthornsandroses/images/9/91/Valkyries.jpg/revision/latest?cb=20210723045848"> | Valkirias(Acotar) |
 
 ***
 
@@ -93,7 +93,7 @@ References for "Rhen"
 | Image | Name |
 | :--------: | :--------: |
 | <img width="400" height="394" src="https://ih1.redbubble.net/image.1811730512.4088/pp,840x830-pad,1000x1000,f8f8f8.jpg"> | Tartaglia(Genshin Impact) |
-| <img width="700" height="394" src="https://i.3djuegos.com/juegos/1777/pokemon_diamond__pearl/fotos/maestras/pokemon_diamond__pearl-297088.jpg"> | Protagonista(Pokemon Diamante) |
+| <img width="700" height="394" src="https://static.wikia.nocookie.net/fairytail/images/4/45/Loke_perfil.png/revision/latest?cb=20141019001204&path-prefix=es"> |Loki(Fairy Tail) |
 
 ## Character Sketches
 
@@ -179,13 +179,33 @@ This Enemy sprite sheet will represent all normal enemies out combat to simplify
 
 ## Concepts & References
 
+| Image | Name |
+| :--------: | :--------: |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
+
 ## Scenery Sketches
+
+| Image | Name |
+| :--------: | :--------: |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
 
 ## Initial Zone design
 
+| Image | Name |
+| :--------: | :--------: |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
+
 ## Tower & floors Design
 
+| Image | Name |
+| :--------: | :--------: |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
+
 ## Shop Design
+
+| Image | Name |
+| :--------: | :--------: |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
 
 ## Boss Scene Design
 
