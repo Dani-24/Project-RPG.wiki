@@ -3,18 +3,17 @@
 * [Characters](https://github.com/Dani-24/RPG/wiki/Art-Bible#characters)
   * [Character References](https://github.com/Dani-24/RPG/wiki/Art-Bible#characters-references)
   * [Character Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#character-sketches)
-  * [Detailed Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#characters-references)
-* [Enemies](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies#detailed-sketches)
+  * [Detailed Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#detailed-sketches)
+  * [Final Characters](https://github.com/Dani-24/RPG/wiki/Art-Bible#final-characters)
+* [Enemies](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies#enemies)
   * [Enemies References](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies-references)
   * [Enemies Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies-sketches)
-  * [Out Of Combat Enemies](https://github.com/Dani-24/RPG/wiki/Art-Bible#out-of-combat-enemies)
+  * [Enemies Sprites](https://github.com/Dani-24/RPG/wiki/Art-Bible#enemies-sprites)
+
 * [Scenery](https://github.com/Dani-24/RPG/wiki/Art-Bible#scenery)
   * [Concepts & References](https://github.com/Dani-24/RPG/wiki/Art-Bible#concepts--references)
-  * [Scenery Sketches](https://github.com/Dani-24/RPG/wiki/Art-Bible#scenery-sketches)
-    * [Initial zone Design](https://github.com/Dani-24/RPG/wiki/Art-Bible#initial-zone-design)
     * [Tower & Floors Design](https://github.com/Dani-24/RPG/wiki/Art-Bible#tower--floors-design)
     * [Shop Design](https://github.com/Dani-24/RPG/wiki/Art-Bible#shop-design)
-    * [Boss Scene Design](https://github.com/Dani-24/RPG/wiki/Art-Bible#boss-scene-design)
 * [Used Software](https://github.com/Dani-24/RPG/wiki/Art-Bible#used-software)
 * [Links and references](https://github.com/Dani-24/RPG/wiki/Art-Bible#links-and-references)
 
@@ -168,9 +167,11 @@ References for "Rhen" (Main Character)
 
 ## Enemies References
 
-| Image | Name |
-| :--------: | :--------: |
-|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/951879993649168395/Idle_protachico.png"> | Boy Player |
+![](https://marketplacecdn.yoyogames.com/images/assets/3655/screenshots/9543_original.png?1461847204)
+![](https://pixeljoint.com/files/icons/full/vp_enemies.png)
+![](https://marketplacecdn.yoyogames.com/images/assets/3655/screenshots/9544_original.png?1461847218)
+![](https://i.pinimg.com/originals/3e/80/9b/3e809b3ddac65c5a13c108dcfd3bb4fc.png)
+
 
 ## Enemies Sketches
 
