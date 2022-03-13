@@ -169,7 +169,15 @@ References for "Rhen"
 
 ## Enemies Sketches
 
-## Out of combat Enemies
+| Image | Name |
+| :--------: | :--------: |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952517122926456873/Attack3.png"> | Flying Eye |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952518094360809522/goblin.png"> | Goblin |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952518763687862292/sorcerer_attack_Animation_1_0.png"> | Evil Wizard |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952519232309067806/Attack3_2.png"> | Mushroom |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952519717082521610/Idle_51.png"> | Fire Snake |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952520349654876260/Attack3_31.png"> | Sckeletton Knight |
+|<img width="280" height="320" src="https://cdn.discordapp.com/attachments/818140279147724820/952520349654876260/Attack3_31.png"> | Sckeletton Knight |
 
 ![enemy](https://media.discordapp.net/attachments/793873010335416325/950876405531553862/kirbo_Recortado_final.png)
 
