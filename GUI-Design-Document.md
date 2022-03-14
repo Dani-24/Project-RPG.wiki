@@ -110,5 +110,16 @@ The purpose of this document is to show the different concepts we will use for t
 
 
 # References
+| Game | Reference |
+| :--------: | :--------: | 
+| Persona 5 Royal | ![Persona 5 Royal_20220304201524](https://user-images.githubusercontent.com/79161102/158085058-607e9dab-80ed-476c-8af5-188a814266c4.jpg) |
+| | ![Persona 5 Royal_20220304193039](https://user-images.githubusercontent.com/79161102/158085400-bc64ac32-f436-4daa-8ca7-656c8cc31143.jpg) |
+| Dragon quest XI | ![WhatsApp Image 2022-03-06 at 18 23 44](https://user-images.githubusercontent.com/79161102/158085354-4ad57048-6b8f-4f88-9770-2eb54becadcd.jpeg) |
+| Dragon quest IX | ![WhatsApp Image 2022-03-06 at 18 10 04](https://user-images.githubusercontent.com/79161102/158085438-0ccab993-a9a8-4074-9c54-7e80f1e859e1.jpeg)|
+| [FF tactics(article)](http://www.destinorpg.es/2017/07/final-fantasy-tactics-20-anos-de-reinado.html) | ![image](https://user-images.githubusercontent.com/79161102/158085704-8146e9fe-306b-4377-b6c4-181151968fbd.png) |
+
+
+
+
 
  
