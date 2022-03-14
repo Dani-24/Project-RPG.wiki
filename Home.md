@@ -1,5 +1,7 @@
 # Welcome to the Project RPG wiki!
 
+Esto te va a, ¡Fascinar!
+
 # Index
 * [Introduction](https://github.com/Dani-24/RPG/wiki#introduction)
 * [Team Members](https://github.com/Dani-24/RPG/wiki#suspicious-team-members)
