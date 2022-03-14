@@ -1,8 +1,7 @@
 # GUI Design Document
 
 ## Index
-- [Introduction](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#introduction)
-- [Flow Diagram](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#flow-diagram)
+- [Introduction](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#Introduction)
 - [GUI sketches](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#GUI-sketches)
 - [References](https://github.com/Dani-24/Project-RPG/wiki/GUI-Design-Document#References)
 
