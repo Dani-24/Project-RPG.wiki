@@ -12,7 +12,6 @@ The purpose of this document is to show the different concepts we will use for t
 
 
 ## GUI sketches
-### Main menu 
 
 
 
